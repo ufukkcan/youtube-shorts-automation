@@ -1,183 +1,134 @@
 {
-  "batch_id": "20261126-1952",
-  "trigger_date": "2026-11-26",
-  "message_id": 436,
-  "created_at": "2026-11-26T19:52:35.983872+00:00",
-  "status": "done",
+  "batch_id": "20261201-1946",
+  "trigger_date": "2026-12-01",
+  "message_id": 439,
+  "created_at": "2026-12-01T19:46:50.718189+00:00",
+  "status": "pending",
   "candidates": [
     {
-      "topic": "The Man Who Never Forgot a Single Day — AJ",
-      "teaser": "She can replay any day of her life like a video — but it's not a superpower, it's a curse.",
-      "video_title": "She Remembers Every Second of Her Life",
-      "video_description": "Jill Price, known as AJ in scientific literature, was the first person diagnosed with hyperthymesia — the inability to forget any day of her life. While it sounds like a gift, she described it as an uncontrollable, exhausting mental prison.",
+      "topic": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov",
+      "teaser": "One man single-handedly prevented a nuclear war — and was punished for it.",
+      "video_title": "He Stopped Nuclear War and Got Punished For It",
+      "video_description": "In 1983, a Soviet officer named Stanislav Petrov received an alert that the US had launched five nuclear missiles. He chose to call it a false alarm — a decision that saved the world. His reward? A reprimand.",
       "tags": [
-        "hyperthymesia",
-        "perfectmemory",
-        "jillprice",
-        "brainfacts",
-        "neuroscience",
-        "memory",
-        "psychology",
+        "stanislavpetrov",
+        "coldwar",
+        "nuclearwar",
+        "sovietunion",
+        "history",
+        "coldwarhistory",
+        "untoldhistory",
         "shorts",
         "viral",
         "facts"
       ],
-      "script": "She can tell you exactly what she ate for breakfast on March 14th, 1988 — without trying. Jill Price was the first human ever diagnosed with perfect autobiographical memory. Every single day since she was 14 plays on a constant loop inside her mind. Scientists called it hyperthymesia. She called it a burden. While you forget most of your life, she cannot forget a single second of hers. Would you want that ability — or would it slowly destroy you?",
+      "script": "In 1983, one man received an alarm saying five US nuclear missiles were incoming — and he had minutes to decide whether to launch a counterstrike. Stanislav Petrov, a Soviet officer, ignored the alarm, calling it a system error with no proof. He was right. The satellites had mistaken sunlight for missile exhaust. He saved hundreds of millions of lives. His reward from the Soviet military? An official reprimand for breaking protocol.",
       "visual_keywords": [
-        "brain memory neuroscience",
-        "woman thinking overwhelmed",
-        "calendar pages",
-        "neuron close up"
+        "nuclear missile launch",
+        "cold war soviet bunker",
+        "military radar screen",
+        "USSR control room"
       ]
     },
     {
-      "topic": "The Candle That Burns Under Water — Thermite",
-      "teaser": "There's a substance on Earth that keeps burning even when you drown it — water makes it worse.",
-      "video_title": "This Fire Cannot Be Put Out With Water",
-      "video_description": "Thermite burns at over 2,500 degrees Celsius and produces its own oxygen during the reaction, meaning water doesn't extinguish it — it can actually accelerate the explosion. Used in military incendiary devices and industrial welding, it is one of the most unstoppable chemical reactions known.",
+      "topic": "The Island That Legally Owns Itself — Republic of Minerva",
+      "teaser": "A group of people built an island from scratch, declared it a country — and governments destroyed it.",
+      "video_title": "They Built a Country From Scratch. It Lasted 2 Months.",
+      "video_description": "In 1972, a Las Vegas millionaire dredged sand onto a Pacific reef, declared it the Republic of Minerva, printed its own currency, and invited citizens. Within two months, the Kingdom of Tonga sent a boat and annexed it by force.",
       "tags": [
-        "thermite",
-        "chemistry",
-        "fire",
-        "chemicalreaction",
-        "sciencefacts",
-        "physics",
-        "explosions",
-        "shorts",
-        "viral",
-        "didyouknow"
-      ],
-      "script": "Pour water on this fire and it explodes. Thermite burns at 2,500 degrees Celsius — hotter than the surface of some stars — and generates its own oxygen as it burns. That means no water, no sand, nothing can stop it once it starts. It melts through steel in seconds. Militaries have used it in incendiary bombs. Welders use it to fuse railway tracks. The reaction lasts only seconds, but the destruction it leaves behind is permanent. What would you even do against something like this?",
-      "visual_keywords": [
-        "thermite reaction sparks",
-        "molten metal burning",
-        "fire underwater",
-        "chemical reaction extreme heat"
-      ]
-    },
-    {
-      "topic": "The Island Owned by a Single Family for 900 Years — Sark",
-      "teaser": "There's a tiny island in Europe where cars are banned, there's no income tax — and one family ruled it for nearly a thousand years.",
-      "video_title": "The Island That Refused the Modern World",
-      "video_description": "Sark, a tiny island in the English Channel, was a feudal state until 2008 — the last feudal territory in the Western world. For nearly 450 years it was ruled by a single hereditary lord, cars were banned, and there was no income tax. Its transition to democracy was forced by a legal battle from two billionaire brothers.",
-      "tags": [
-        "sark",
-        "feudalism",
-        "islandfacts",
-        "history",
-        "weirdlaws",
-        "channelislands",
+        "republicofminerva",
+        "micronation",
+        "lostcountries",
+        "pacificocean",
+        "strangehistory",
+        "unrecognizedcountries",
         "historyfacts",
         "shorts",
         "viral",
-        "facts"
+        "trending"
       ],
-      "script": "Until 2008, one island in Europe had no democracy, no cars, no income tax — and a single lord who controlled everything. Sark, a three-mile island in the English Channel, was the last feudal state in the Western world. Its ruler inherited absolute power through a system unchanged since 1565. It took two billionaire brothers filing a human rights lawsuit to finally force elections. A place frozen in medieval law survived into the age of smartphones. How did no one notice sooner?",
+      "script": "In 1972, a Las Vegas millionaire physically built a new country. He dredged tons of sand onto a Pacific reef, named it the Republic of Minerva, designed a flag, minted coins, and issued a formal declaration of independence. Nations ignored him — until Tonga didn't. The tiny Polynesian kingdom sailed a boat there, raised their flag, and annexed the island. The world's newest country lasted exactly two months. The reef is still disputed today.",
       "visual_keywords": [
-        "sark island aerial",
-        "english channel island",
-        "medieval feudal castle",
-        "horse carriage countryside"
+        "pacific ocean reef aerial",
+        "sand dredging ocean",
+        "tiny island flag",
+        "polynesia coastline"
       ]
     },
     {
-      "topic": "The Color That Didn't Exist Until 1850 — Blue",
-      "teaser": "Ancient civilizations couldn't see the color blue — not because they were blind, but because it didn't exist in their world.",
-      "video_title": "Ancient Humans Literally Could Not See Blue",
-      "video_description": "Linguists and cognitive scientists discovered that ancient languages, including Homer's Greek, had no word for blue. The Himba tribe of Namibia, who still lack a word for it today, genuinely struggle to distinguish blue from green in tests. If your language has no word for a color, your brain may not register it as distinct.",
+      "topic": "The Human Body's Secret Organ — The Mesentery",
+      "teaser": "Scientists just discovered a brand-new human organ — and it's been inside you your entire life.",
+      "video_title": "There's an Organ Inside You Doctors Just Found",
+      "video_description": "For centuries, the mesentery was thought to be just a few separate tissue fragments holding the intestines in place. In 2017, researchers reclassified it as a single, continuous organ — rewriting every medical textbook in the world.",
       "tags": [
-        "bluecolor",
-        "languagescience",
-        "colourperception",
-        "cognitivescience",
-        "brainfacts",
-        "linguistics",
-        "ancienthistory",
+        "mesentery",
+        "humanbody",
+        "anatomy",
+        "medicaldiscovery",
+        "science",
+        "bodyfacts",
+        "neworganfound",
         "shorts",
         "viral",
         "didyouknow"
       ],
-      "script": "Homer described the ocean as \"wine-dark\" — because ancient Greeks had no word for blue. And scientists now believe if you have no word for a color, your brain genuinely cannot isolate it. The Himba tribe in Namibia still have no word for blue today, and in lab tests they cannot separate a blue square from a field of green ones. Blue pigment barely existed in nature. The sky was just... nothing. When did blue become real to you?",
+      "script": "There is an organ inside your body that medicine completely missed for five hundred years. The mesentery sits in your abdomen, connecting your intestines to the rest of your body. For centuries, anatomists thought it was just scattered tissue fragments — nothing important. Then in 2017, researchers at the University of Limerick proved it is one single, continuous organ. Every medical textbook on Earth had to be rewritten. Scientists still aren't sure exactly what it does.",
       "visual_keywords": [
-        "blue sky perception",
-        "color blindness test",
-        "ancient greek painting ocean",
-        "namibia tribe colorful"
+        "human anatomy digestive system",
+        "abdominal organs medical illustration",
+        "intestines body scan",
+        "medical research lab"
       ]
     },
     {
-      "topic": "The Neutron Star So Dense a Teaspoon Weighs a Billion Tons",
-      "teaser": "There's an object in space so impossibly dense that a single spoonful of it would sink straight through the Earth.",
-      "video_title": "One Spoonful of This Would Destroy Earth",
-      "video_description": "Neutron stars are the collapsed cores of massive stars, compressed to a diameter of roughly 20 kilometers but containing more mass than our Sun. A teaspoon of neutron star material would weigh approximately one billion tons on Earth. They also spin hundreds of times per second, emitting beams of radiation detectable across the galaxy.",
+      "topic": "The Tree That Smells Like Death to Attract Pollinators — Titan Arum",
+      "teaser": "This flower only blooms once every decade — and when it does, the entire building has to be evacuated.",
+      "video_title": "This Flower Blooms Once a Decade and Clears Buildings",
+      "video_description": "The Titan Arum, or corpse flower, can take up to ten years to bloom. When it finally does, it releases a smell identical to rotting human flesh to attract insects — and heats itself to body temperature to spread the odor faster.",
       "tags": [
-        "neutronstar",
-        "spacefacts",
-        "astrophysics",
-        "universe",
-        "cosmology",
-        "physics",
-        "starsscience",
+        "corpseflower",
+        "titanarumbloom",
+        "rarestflower",
+        "botany",
+        "plantscience",
+        "naturefacts",
+        "weirdnature",
         "shorts",
         "viral",
         "facts"
       ],
-      "script": "A dead star the size of a city is somehow heavier than our entire Sun. Neutron stars collapse so violently that a single teaspoon of their core weighs one billion tons. Drop it on Earth and it falls straight through to the other side. Some of them spin 700 times per second, firing radiation beams across the galaxy like a cosmic lighthouse. They are the most extreme objects in existence that haven't yet crossed into a black hole. What exactly is the line between a star and nothing?",
+      "script": "This plant spends up to ten years doing absolutely nothing. Then, over a single 48-hour window, it erupts into a two-meter-tall bloom — and immediately begins producing the precise chemical scent of a rotting human corpse. The Titan Arum even heats itself to 37 degrees Celsius, human body temperature, to push the smell further. Beetles and flies swarm it, thinking they've found a carcass. The flower uses them to pollinate, then collapses — and disappears for another decade.",
       "visual_keywords": [
-        "neutron star pulsar space",
-        "star explosion supernova",
-        "galaxy deep space",
-        "cosmic radiation beam"
+        "corpse flower blooming",
+        "titan arum giant plant",
+        "tropical rainforest floor",
+        "exotic flower closeup"
+      ]
+    },
+    {
+      "topic": "The Pilot Who Ejected at Mach 2.5 and Survived Without a Plane — George Smith",
+      "teaser": "He ejected from a fighter jet at the speed of a bullet — doctors said he had a 1% chance of surviving the next hour.",
+      "video_title": "He Ejected at Mach 2.5. No One Expected Him to Live.",
+      "video_description": "In 1955, test pilot George Smith accidentally exceeded Mach 2.5 when his jet malfunctioned and he was forced to eject. The force was so extreme that his face was ripped backward, his organs shifted, and he was unconscious before he hit the ocean. He survived — and his autopsy notes were written before he woke up.",
+      "tags": [
+        "georgesmithpilot",
+        "ejection",
+        "testpilot",
+        "aviation",
+        "coldwarhistory",
+        "survivorstory",
+        "aviationfacts",
+        "shorts",
+        "viral",
+        "trending"
+      ],
+      "script": "In 1955, test pilot George Smith's fighter jet locked into a dive and hit Mach 2.5 — roughly 2,700 kilometers per hour. He ejected. The force tore his helmet off, ripped his face backward, shifted his internal organs, and knocked him unconscious before he hit the Pacific Ocean. A nearby boat pulled him out. Doctors who examined him had already begun writing his autopsy. He woke up four days later. The human body was never supposed to survive that — and nobody knew why his did.",
+      "visual_keywords": [
+        "fighter jet ejection seat",
+        "supersonic aircraft cockpit",
+        "military test pilot 1950s",
+        "ocean rescue helicopter"
       ]
     }
-  ],
-  "candidate": {
-    "topic": "The Man Who Never Forgot a Single Day — AJ",
-    "teaser": "She can replay any day of her life like a video — but it's not a superpower, it's a curse.",
-    "video_title": "She Remembers Every Second of Her Life",
-    "video_description": "The Man Who Never Forgot a Single Day — AJ\n\n#hyperthymesia #perfectmemory #jillprice #brainfacts #neuroscience",
-    "tags": [
-      "hyperthymesia",
-      "perfectmemory",
-      "jillprice",
-      "brainfacts",
-      "neuroscience",
-      "memory",
-      "psychology",
-      "shorts",
-      "viral",
-      "facts"
-    ],
-    "script": "She can tell you exactly what she ate for breakfast on March 14th, 1988 — without trying. Jill Price was the first human ever diagnosed with perfect autobiographical memory. Every single day since she was 14 plays on a constant loop inside her mind. Scientists called it hyperthymesia. She called it a burden. While you forget most of your life, she cannot forget a single second of hers. Would you want that ability — or would it slowly destroy you?",
-    "visual_keywords": [
-      "brain memory neuroscience",
-      "woman thinking overwhelmed",
-      "calendar pages",
-      "neuron close up"
-    ]
-  },
-  "hashtag_options": [
-    "hyperthymesia",
-    "perfectmemory",
-    "jillprice",
-    "brainfacts",
-    "neuroscience",
-    "memory",
-    "psychology",
-    "shorts",
-    "viral",
-    "facts"
-  ],
-  "hashtag_message_id": 434,
-  "selected_hashtags": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "hashtag_started_at": "2026-11-27T19:55:17.088877+00:00",
-  "video_file_id": "BAACAgQAAxkDAAIBtGsLHVRH0Lfo1oI8CwhNdbmXV68aAALbHwACvCFYUAG2hcz-pCNnPQQ",
-  "review_started_at": "2026-11-28T18:28:37.084693+00:00",
-  "attempts": 1
+  ]
 }
