@@ -3,7 +3,7 @@
   "trigger_date": "2026-12-01",
   "message_id": 439,
   "created_at": "2026-12-01T19:46:50.718189+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov",
@@ -130,5 +130,45 @@
         "ocean rescue helicopter"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov",
+    "teaser": "One man single-handedly prevented a nuclear war — and was punished for it.",
+    "video_title": "He Stopped Nuclear War and Got Punished For It",
+    "video_description": "In 1983, a Soviet officer named Stanislav Petrov received an alert that the US had launched five nuclear missiles. He chose to call it a false alarm — a decision that saved the world. His reward? A reprimand.",
+    "tags": [
+      "stanislavpetrov",
+      "coldwar",
+      "nuclearwar",
+      "sovietunion",
+      "history",
+      "coldwarhistory",
+      "untoldhistory",
+      "shorts",
+      "viral",
+      "facts"
+    ],
+    "script": "In 1983, one man received an alarm saying five US nuclear missiles were incoming — and he had minutes to decide whether to launch a counterstrike. Stanislav Petrov, a Soviet officer, ignored the alarm, calling it a system error with no proof. He was right. The satellites had mistaken sunlight for missile exhaust. He saved hundreds of millions of lives. His reward from the Soviet military? An official reprimand for breaking protocol.",
+    "visual_keywords": [
+      "nuclear missile launch",
+      "cold war soviet bunker",
+      "military radar screen",
+      "USSR control room"
+    ]
+  },
+  "hashtag_options": [
+    "stanislavpetrov",
+    "coldwar",
+    "nuclearwar",
+    "sovietunion",
+    "history",
+    "coldwarhistory",
+    "untoldhistory",
+    "shorts",
+    "viral",
+    "facts"
+  ],
+  "hashtag_message_id": 440,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-02T15:47:49.682883+00:00"
 }
