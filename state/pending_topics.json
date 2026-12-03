@@ -1,9 +1,9 @@
 {
   "batch_id": "20261201-1946",
   "trigger_date": "2026-12-01",
-  "message_id": 439,
+  "message_id": 442,
   "created_at": "2026-12-01T19:46:50.718189+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov",
@@ -135,7 +135,7 @@
     "topic": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov",
     "teaser": "One man single-handedly prevented a nuclear war — and was punished for it.",
     "video_title": "He Stopped Nuclear War and Got Punished For It",
-    "video_description": "In 1983, a Soviet officer named Stanislav Petrov received an alert that the US had launched five nuclear missiles. He chose to call it a false alarm — a decision that saved the world. His reward? A reprimand.",
+    "video_description": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov\n\n#stanislavpetrov #coldwar #nuclearwar #sovietunion #history",
     "tags": [
       "stanislavpetrov",
       "coldwar",
@@ -169,6 +169,15 @@
     "facts"
   ],
   "hashtag_message_id": 440,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-02T15:47:49.682883+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-02T15:47:49.682883+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIBumsRqwZ0Icp2HIL-y-1rO8ZTUR_vAAKiMQACxE2QUJ8KTW8cEvecPQQ",
+  "review_started_at": "2026-12-03T17:46:46.893902+00:00",
+  "attempts": 1
 }
