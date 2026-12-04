@@ -1,183 +1,134 @@
 {
-  "batch_id": "20261201-1946",
-  "trigger_date": "2026-12-01",
-  "message_id": 442,
-  "created_at": "2026-12-01T19:46:50.718189+00:00",
-  "status": "done",
+  "batch_id": "20261204-1801",
+  "trigger_date": "2026-12-04",
+  "message_id": 444,
+  "created_at": "2026-12-04T18:01:54.158186+00:00",
+  "status": "pending",
   "candidates": [
     {
-      "topic": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov",
-      "teaser": "One man single-handedly prevented a nuclear war — and was punished for it.",
-      "video_title": "He Stopped Nuclear War and Got Punished For It",
-      "video_description": "In 1983, a Soviet officer named Stanislav Petrov received an alert that the US had launched five nuclear missiles. He chose to call it a false alarm — a decision that saved the world. His reward? A reprimand.",
+      "topic": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth",
+      "teaser": "There's a vault buried deep in Arctic ice holding the last copies of nearly every plant on Earth — and it just quietly saved its first civilization.",
+      "video_title": "The Vault That Could Restart Life on Earth",
+      "video_description": "Deep inside a Norwegian mountain, the Svalbard Global Seed Vault stores over 1.3 million seed samples from almost every nation on Earth. In 2015, it was opened for the first time ever — not as a drill, but as a real emergency.",
       "tags": [
-        "stanislavpetrov",
-        "coldwar",
-        "nuclearwar",
-        "sovietunion",
-        "history",
-        "coldwarhistory",
-        "untoldhistory",
+        "svalbard",
+        "seedvault",
+        "doomsday",
+        "arctic",
+        "globalwarming",
+        "agriculture",
+        "survival",
         "shorts",
         "viral",
         "facts"
       ],
-      "script": "In 1983, one man received an alarm saying five US nuclear missiles were incoming — and he had minutes to decide whether to launch a counterstrike. Stanislav Petrov, a Soviet officer, ignored the alarm, calling it a system error with no proof. He was right. The satellites had mistaken sunlight for missile exhaust. He saved hundreds of millions of lives. His reward from the Soviet military? An official reprimand for breaking protocol.",
+      "script": "In 2015, a vault buried inside an Arctic mountain was cracked open for the first time in history — not as a test, but as a real emergency. Syria had collapsed into war, and scientists needed their own seeds back just to survive. The Svalbard Global Seed Vault sits 130 meters deep inside a Norwegian mountain, holding 1.3 million seed varieties from 193 countries. It was designed for the end of the world. It was needed far sooner. So the question is — what happens when it runs out of room?",
       "visual_keywords": [
-        "nuclear missile launch",
-        "cold war soviet bunker",
-        "military radar screen",
-        "USSR control room"
+        "arctic vault entrance",
+        "seed storage frozen",
+        "Norway mountain snow",
+        "agriculture seeds closeup"
       ]
     },
     {
-      "topic": "The Island That Legally Owns Itself — Republic of Minerva",
-      "teaser": "A group of people built an island from scratch, declared it a country — and governments destroyed it.",
-      "video_title": "They Built a Country From Scratch. It Lasted 2 Months.",
-      "video_description": "In 1972, a Las Vegas millionaire dredged sand onto a Pacific reef, declared it the Republic of Minerva, printed its own currency, and invited citizens. Within two months, the Kingdom of Tonga sent a boat and annexed it by force.",
+      "topic": "The Man Who Lived Inside an Airport for 18 Years — Merhan Nasseri",
+      "teaser": "One man made a home inside a Paris airport for 18 years — not because he had nowhere to go, but because the world legally refused to let him exist anywhere else.",
+      "video_title": "He Lived in an Airport for 18 Years",
+      "video_description": "Merhan Nasseri was stranded in Terminal 1 of Charles de Gaulle Airport from 1988 to 2006 — stateless, documentless, and legally invisible. His story inspired the Steven Spielberg film The Terminal.",
       "tags": [
-        "republicofminerva",
-        "micronation",
-        "lostcountries",
-        "pacificocean",
-        "strangehistory",
-        "unrecognizedcountries",
-        "historyfacts",
-        "shorts",
-        "viral",
-        "trending"
-      ],
-      "script": "In 1972, a Las Vegas millionaire physically built a new country. He dredged tons of sand onto a Pacific reef, named it the Republic of Minerva, designed a flag, minted coins, and issued a formal declaration of independence. Nations ignored him — until Tonga didn't. The tiny Polynesian kingdom sailed a boat there, raised their flag, and annexed the island. The world's newest country lasted exactly two months. The reef is still disputed today.",
-      "visual_keywords": [
-        "pacific ocean reef aerial",
-        "sand dredging ocean",
-        "tiny island flag",
-        "polynesia coastline"
-      ]
-    },
-    {
-      "topic": "The Human Body's Secret Organ — The Mesentery",
-      "teaser": "Scientists just discovered a brand-new human organ — and it's been inside you your entire life.",
-      "video_title": "There's an Organ Inside You Doctors Just Found",
-      "video_description": "For centuries, the mesentery was thought to be just a few separate tissue fragments holding the intestines in place. In 2017, researchers reclassified it as a single, continuous organ — rewriting every medical textbook in the world.",
-      "tags": [
-        "mesentery",
-        "humanbody",
-        "anatomy",
-        "medicaldiscovery",
-        "science",
-        "bodyfacts",
-        "neworganfound",
+        "merhanNassau",
+        "airport",
+        "stateless",
+        "charlesdeGaulle",
+        "humanrights",
+        "strangestory",
+        "history",
         "shorts",
         "viral",
         "didyouknow"
       ],
-      "script": "There is an organ inside your body that medicine completely missed for five hundred years. The mesentery sits in your abdomen, connecting your intestines to the rest of your body. For centuries, anatomists thought it was just scattered tissue fragments — nothing important. Then in 2017, researchers at the University of Limerick proved it is one single, continuous organ. Every medical textbook on Earth had to be rewritten. Scientists still aren't sure exactly what it does.",
+      "script": "In 1988, a man sat down in a Paris airport — and didn't leave for 18 years. Merhan Nasseri had been expelled from Iran, rejected by eight countries, and when his documents were stolen, he became legally invisible. No nation would accept him. France couldn't deport him. So Terminal 1 of Charles de Gaulle became his bedroom, his dining room, his entire world. He read, wrote his diary, and watched thousands of people pass through — all going somewhere he never could. His story inspired a Spielberg film. But the real ending is far stranger.",
       "visual_keywords": [
-        "human anatomy digestive system",
-        "abdominal organs medical illustration",
-        "intestines body scan",
-        "medical research lab"
+        "airport terminal empty",
+        "passport documents",
+        "Charles de Gaulle airport",
+        "man sitting alone waiting"
       ]
     },
     {
-      "topic": "The Tree That Smells Like Death to Attract Pollinators — Titan Arum",
-      "teaser": "This flower only blooms once every decade — and when it does, the entire building has to be evacuated.",
-      "video_title": "This Flower Blooms Once a Decade and Clears Buildings",
-      "video_description": "The Titan Arum, or corpse flower, can take up to ten years to bloom. When it finally does, it releases a smell identical to rotting human flesh to attract insects — and heats itself to body temperature to spread the odor faster.",
+      "topic": "The Genetic Chimerism — People Who Are Two People at Once",
+      "teaser": "A woman almost lost custody of her own children because DNA tests proved she was not their biological mother — even though she had given birth to them herself.",
+      "video_title": "She Gave Birth But DNA Said She's Not the Mother",
+      "video_description": "Lydia Fairchild's DNA didn't match her own children's. She wasn't a fraud — she was a chimera, a person carrying two completely different sets of DNA inside a single body. This phenomenon is rarer and stranger than anyone expected.",
       "tags": [
-        "corpseflower",
-        "titanarumbloom",
-        "rarestflower",
-        "botany",
-        "plantscience",
-        "naturefacts",
-        "weirdnature",
+        "chimerism",
+        "DNA",
+        "genetics",
+        "humanbody",
+        "science",
+        "raredisease",
+        "biology",
         "shorts",
         "viral",
         "facts"
       ],
-      "script": "This plant spends up to ten years doing absolutely nothing. Then, over a single 48-hour window, it erupts into a two-meter-tall bloom — and immediately begins producing the precise chemical scent of a rotting human corpse. The Titan Arum even heats itself to 37 degrees Celsius, human body temperature, to push the smell further. Beetles and flies swarm it, thinking they've found a carcass. The flower uses them to pollinate, then collapses — and disappears for another decade.",
+      "script": "She gave birth in front of witnesses — but her DNA said the children weren't hers. Lydia Fairchild was accused of fraud, nearly lost her kids, and was investigated by the state. The truth was stranger than any crime. She was a chimera — a single human body carrying two completely separate sets of DNA, produced when two fraternal twin embryos fused in the womb. Her reproductive tissue had one genome. Her blood had another. Scientists estimate thousands of people are chimeras right now — and have no idea. How many tests have already given the wrong answer?",
       "visual_keywords": [
-        "corpse flower blooming",
-        "titan arum giant plant",
-        "tropical rainforest floor",
-        "exotic flower closeup"
+        "DNA strand closeup",
+        "genetics laboratory",
+        "human cells microscope",
+        "twin embryo biology"
       ]
     },
     {
-      "topic": "The Pilot Who Ejected at Mach 2.5 and Survived Without a Plane — George Smith",
-      "teaser": "He ejected from a fighter jet at the speed of a bullet — doctors said he had a 1% chance of surviving the next hour.",
-      "video_title": "He Ejected at Mach 2.5. No One Expected Him to Live.",
-      "video_description": "In 1955, test pilot George Smith accidentally exceeded Mach 2.5 when his jet malfunctioned and he was forced to eject. The force was so extreme that his face was ripped backward, his organs shifted, and he was unconscious before he hit the ocean. He survived — and his autopsy notes were written before he woke up.",
+      "topic": "The Sleeping Army — 8,000 Soldiers Buried Alive by Their Own Emperor",
+      "teaser": "An emperor ordered 8,000 life-sized soldiers buried underground with him — and each one has a completely unique face, as if copied from a real person.",
+      "video_title": "8,000 Soldiers Buried Alive for One Emperor",
+      "video_description": "China's Terracotta Army was created around 210 BCE for Emperor Qin Shi Huang's afterlife. Each of the 8,000 figures has a distinct face, and the tomb they guard has never been fully excavated — because the booby traps inside may still be active.",
       "tags": [
-        "georgesmithpilot",
-        "ejection",
-        "testpilot",
-        "aviation",
-        "coldwarhistory",
-        "survivorstory",
-        "aviationfacts",
+        "terracottaarmy",
+        "qinshihuang",
+        "ancientchina",
+        "archaeology",
+        "history",
+        "emperor",
+        "worldwonders",
         "shorts",
         "viral",
         "trending"
       ],
-      "script": "In 1955, test pilot George Smith's fighter jet locked into a dive and hit Mach 2.5 — roughly 2,700 kilometers per hour. He ejected. The force tore his helmet off, ripped his face backward, shifted his internal organs, and knocked him unconscious before he hit the Pacific Ocean. A nearby boat pulled him out. Doctors who examined him had already begun writing his autopsy. He woke up four days later. The human body was never supposed to survive that — and nobody knew why his did.",
+      "script": "He buried 8,000 soldiers underground — each one with a different face, as if sculpted from a real human being. Emperor Qin Shi Huang built his terracotta army in 210 BCE to guard him in the afterlife. But the tomb at the center has never been opened. Ancient texts describe rivers of flowing mercury inside, and sensors confirm toxic mercury vapor still surrounds it today. Archaeologists are afraid to dig. The emperor has been waiting 2,200 years. The real question is — what exactly was he trying to protect?",
       "visual_keywords": [
-        "fighter jet ejection seat",
-        "supersonic aircraft cockpit",
-        "military test pilot 1950s",
-        "ocean rescue helicopter"
+        "terracotta warriors pit",
+        "ancient China excavation",
+        "emperor tomb archaeology",
+        "clay soldier face closeup"
+      ]
+    },
+    {
+      "topic": "The Wound That Showed Science Was Wrong — Phineas Gage",
+      "teaser": "A metal rod shot straight through a man's skull in 1848 — he survived, walked away, and talked normally — but the man who came back was a completely different person.",
+      "video_title": "A Rod Through His Skull Changed Who He Was",
+      "video_description": "In 1848, railroad worker Phineas Gage survived a 3-foot iron rod passing through his frontal lobe. His memory and speech were intact — but his personality was permanently destroyed. His case rewrote everything science believed about identity and the brain.",
+      "tags": [
+        "phineasgage",
+        "brain",
+        "neuroscience",
+        "frontalLobe",
+        "medicalhistory",
+        "psychology",
+        "humanmind",
+        "shorts",
+        "viral",
+        "didyouknow"
+      ],
+      "script": "In 1848, a 3-foot iron rod shot straight through Phineas Gage's skull and landed 25 meters away — and he sat up, spoke calmly, and walked to the doctor himself. His memory was perfect. His speech was perfect. But within weeks, everyone who knew him said the same thing: Gage was no longer Gage. He became impulsive, profane, unreliable — a stranger in his own body. His case proved for the first time that personality lives in a specific part of the brain. Destroy that part — and who exactly survives?",
+      "visual_keywords": [
+        "human brain anatomy",
+        "skull x-ray",
+        "19th century medicine",
+        "frontal lobe diagram"
       ]
     }
-  ],
-  "candidate": {
-    "topic": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov",
-    "teaser": "One man single-handedly prevented a nuclear war — and was punished for it.",
-    "video_title": "He Stopped Nuclear War and Got Punished For It",
-    "video_description": "The Man Who Stopped a Nuclear War Alone — Stanislav Petrov\n\n#stanislavpetrov #coldwar #nuclearwar #sovietunion #history",
-    "tags": [
-      "stanislavpetrov",
-      "coldwar",
-      "nuclearwar",
-      "sovietunion",
-      "history",
-      "coldwarhistory",
-      "untoldhistory",
-      "shorts",
-      "viral",
-      "facts"
-    ],
-    "script": "In 1983, one man received an alarm saying five US nuclear missiles were incoming — and he had minutes to decide whether to launch a counterstrike. Stanislav Petrov, a Soviet officer, ignored the alarm, calling it a system error with no proof. He was right. The satellites had mistaken sunlight for missile exhaust. He saved hundreds of millions of lives. His reward from the Soviet military? An official reprimand for breaking protocol.",
-    "visual_keywords": [
-      "nuclear missile launch",
-      "cold war soviet bunker",
-      "military radar screen",
-      "USSR control room"
-    ]
-  },
-  "hashtag_options": [
-    "stanislavpetrov",
-    "coldwar",
-    "nuclearwar",
-    "sovietunion",
-    "history",
-    "coldwarhistory",
-    "untoldhistory",
-    "shorts",
-    "viral",
-    "facts"
-  ],
-  "hashtag_message_id": 440,
-  "selected_hashtags": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "hashtag_started_at": "2026-12-02T15:47:49.682883+00:00",
-  "video_file_id": "BAACAgQAAxkDAAIBumsRqwZ0Icp2HIL-y-1rO8ZTUR_vAAKiMQACxE2QUJ8KTW8cEvecPQQ",
-  "review_started_at": "2026-12-03T17:46:46.893902+00:00",
-  "attempts": 1
+  ]
 }
