@@ -3,7 +3,7 @@
   "trigger_date": "2026-12-04",
   "message_id": 444,
   "created_at": "2026-12-04T18:01:54.158186+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth",
@@ -130,5 +130,45 @@
         "frontal lobe diagram"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth",
+    "teaser": "There's a vault buried deep in Arctic ice holding the last copies of nearly every plant on Earth — and it just quietly saved its first civilization.",
+    "video_title": "The Vault That Could Restart Life on Earth",
+    "video_description": "Deep inside a Norwegian mountain, the Svalbard Global Seed Vault stores over 1.3 million seed samples from almost every nation on Earth. In 2015, it was opened for the first time ever — not as a drill, but as a real emergency.",
+    "tags": [
+      "svalbard",
+      "seedvault",
+      "doomsday",
+      "arctic",
+      "globalwarming",
+      "agriculture",
+      "survival",
+      "shorts",
+      "viral",
+      "facts"
+    ],
+    "script": "In 2015, a vault buried inside an Arctic mountain was cracked open for the first time in history — not as a test, but as a real emergency. Syria had collapsed into war, and scientists needed their own seeds back just to survive. The Svalbard Global Seed Vault sits 130 meters deep inside a Norwegian mountain, holding 1.3 million seed varieties from 193 countries. It was designed for the end of the world. It was needed far sooner. So the question is — what happens when it runs out of room?",
+    "visual_keywords": [
+      "arctic vault entrance",
+      "seed storage frozen",
+      "Norway mountain snow",
+      "agriculture seeds closeup"
+    ]
+  },
+  "hashtag_options": [
+    "svalbard",
+    "seedvault",
+    "doomsday",
+    "arctic",
+    "globalwarming",
+    "agriculture",
+    "survival",
+    "shorts",
+    "viral",
+    "facts"
+  ],
+  "hashtag_message_id": 445,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-05T17:24:43.966711+00:00"
 }
