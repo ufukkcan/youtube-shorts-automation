@@ -1,9 +1,9 @@
 {
   "batch_id": "20261204-1801",
   "trigger_date": "2026-12-04",
-  "message_id": 444,
+  "message_id": 447,
   "created_at": "2026-12-04T18:01:54.158186+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth",
@@ -135,7 +135,7 @@
     "topic": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth",
     "teaser": "There's a vault buried deep in Arctic ice holding the last copies of nearly every plant on Earth — and it just quietly saved its first civilization.",
     "video_title": "The Vault That Could Restart Life on Earth",
-    "video_description": "Deep inside a Norwegian mountain, the Svalbard Global Seed Vault stores over 1.3 million seed samples from almost every nation on Earth. In 2015, it was opened for the first time ever — not as a drill, but as a real emergency.",
+    "video_description": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth\n\n#svalbard #seedvault #doomsday #arctic #globalwarming",
     "tags": [
       "svalbard",
       "seedvault",
@@ -169,6 +169,15 @@
     "facts"
   ],
   "hashtag_message_id": 445,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-05T17:24:43.966711+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-05T17:24:43.966711+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIBv2sV0NT0-j1UsAN0hVAT_B5xHYbPAAJ_HQACXkixUODvqlP18XMyPQQ",
+  "review_started_at": "2026-12-06T21:17:08.981822+00:00",
+  "attempts": 1
 }
