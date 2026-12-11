@@ -1,183 +1,139 @@
 {
-  "batch_id": "20261204-1801",
-  "trigger_date": "2026-12-04",
-  "message_id": 447,
-  "created_at": "2026-12-04T18:01:54.158186+00:00",
-  "status": "done",
+  "batch_id": "20261211-2022",
+  "trigger_date": "2026-12-11",
+  "message_id": 450,
+  "created_at": "2026-12-11T20:22:19.909243+00:00",
+  "status": "pending",
   "candidates": [
     {
-      "topic": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth",
-      "teaser": "There's a vault buried deep in Arctic ice holding the last copies of nearly every plant on Earth — and it just quietly saved its first civilization.",
-      "video_title": "The Vault That Could Restart Life on Earth",
-      "video_description": "Deep inside a Norwegian mountain, the Svalbard Global Seed Vault stores over 1.3 million seed samples from almost every nation on Earth. In 2015, it was opened for the first time ever — not as a drill, but as a real emergency.",
+      "topic": "The Voynich Manuscript — Undeciphered Book No One Can Read",
+      "teaser": "A 600-year-old book exists that no linguist, codebreaker, or AI has ever been able to read — and it might not even be a language.",
+      "video_title": "The Book No Human Has Ever Been Able to Read",
+      "video_description": "The Voynich Manuscript is a 240-page illustrated book written in an unknown script that has defeated every cryptographer, linguist, and AI system ever pointed at it. Carbon-dated to the early 1400s, it may be the world's greatest unsolved puzzle — or the greatest hoax.",
       "tags": [
-        "svalbard",
-        "seedvault",
-        "doomsday",
-        "arctic",
-        "globalwarming",
-        "agriculture",
-        "survival",
+        "voynichmanuscript",
+        "unsolvedmystery",
+        "ancientbooks",
+        "cryptography",
+        "historymystery",
+        "medievalhistory",
         "shorts",
         "viral",
-        "facts"
-      ],
-      "script": "In 2015, a vault buried inside an Arctic mountain was cracked open for the first time in history — not as a test, but as a real emergency. Syria had collapsed into war, and scientists needed their own seeds back just to survive. The Svalbard Global Seed Vault sits 130 meters deep inside a Norwegian mountain, holding 1.3 million seed varieties from 193 countries. It was designed for the end of the world. It was needed far sooner. So the question is — what happens when it runs out of room?",
-      "visual_keywords": [
-        "arctic vault entrance",
-        "seed storage frozen",
-        "Norway mountain snow",
-        "agriculture seeds closeup"
-      ]
-    },
-    {
-      "topic": "The Man Who Lived Inside an Airport for 18 Years — Merhan Nasseri",
-      "teaser": "One man made a home inside a Paris airport for 18 years — not because he had nowhere to go, but because the world legally refused to let him exist anywhere else.",
-      "video_title": "He Lived in an Airport for 18 Years",
-      "video_description": "Merhan Nasseri was stranded in Terminal 1 of Charles de Gaulle Airport from 1988 to 2006 — stateless, documentless, and legally invisible. His story inspired the Steven Spielberg film The Terminal.",
-      "tags": [
-        "merhanNassau",
-        "airport",
-        "stateless",
-        "charlesdeGaulle",
-        "humanrights",
-        "strangestory",
-        "history",
-        "shorts",
-        "viral",
+        "facts",
         "didyouknow"
       ],
-      "script": "In 1988, a man sat down in a Paris airport — and didn't leave for 18 years. Merhan Nasseri had been expelled from Iran, rejected by eight countries, and when his documents were stolen, he became legally invisible. No nation would accept him. France couldn't deport him. So Terminal 1 of Charles de Gaulle became his bedroom, his dining room, his entire world. He read, wrote his diary, and watched thousands of people pass through — all going somewhere he never could. His story inspired a Spielberg film. But the real ending is far stranger.",
+      "script": "This 600-year-old book has been read by zero people — ever. The Voynich Manuscript, carbon-dated to 1404, is 240 pages of dense, flowing text with detailed illustrations of unknown plants, naked figures, and star charts. NSA codebreakers cracked Nazi Enigma. They couldn't crack this. Every linguist, every AI model, every genius pointed at it has failed. Some think it's a lost language. Others think it's an elaborate hoax. The scary part? Nobody can prove either.",
       "visual_keywords": [
-        "airport terminal empty",
-        "passport documents",
-        "Charles de Gaulle airport",
-        "man sitting alone waiting"
+        "ancient manuscript",
+        "medieval book",
+        "mysterious writing",
+        "old parchment",
+        "cryptography symbols"
       ]
     },
     {
-      "topic": "The Genetic Chimerism — People Who Are Two People at Once",
-      "teaser": "A woman almost lost custody of her own children because DNA tests proved she was not their biological mother — even though she had given birth to them herself.",
-      "video_title": "She Gave Birth But DNA Said She's Not the Mother",
-      "video_description": "Lydia Fairchild's DNA didn't match her own children's. She wasn't a fraud — she was a chimera, a person carrying two completely different sets of DNA inside a single body. This phenomenon is rarer and stranger than anyone expected.",
+      "topic": "The Identical Strangers — Jim Twins Separated at Birth",
+      "teaser": "Two strangers met at age 39 and discovered they had lived almost the exact same life — without ever knowing each other existed.",
+      "video_title": "Two Men Lived the Same Life Without Ever Meeting",
+      "video_description": "The Jim Twins — James Lewis and James Springer — were identical twins separated at birth and reunited at 39. They had the same name, married women with the same names, drove the same car model, and had dogs with the same name. Their story reshaped how scientists think about genetics vs. environment.",
       "tags": [
-        "chimerism",
-        "DNA",
+        "jimtwins",
+        "identicaltwins",
+        "separatedatbirth",
         "genetics",
-        "humanbody",
-        "science",
-        "raredisease",
-        "biology",
+        "humanpsychology",
+        "sciencefacts",
         "shorts",
         "viral",
-        "facts"
-      ],
-      "script": "She gave birth in front of witnesses — but her DNA said the children weren't hers. Lydia Fairchild was accused of fraud, nearly lost her kids, and was investigated by the state. The truth was stranger than any crime. She was a chimera — a single human body carrying two completely separate sets of DNA, produced when two fraternal twin embryos fused in the womb. Her reproductive tissue had one genome. Her blood had another. Scientists estimate thousands of people are chimeras right now — and have no idea. How many tests have already given the wrong answer?",
-      "visual_keywords": [
-        "DNA strand closeup",
-        "genetics laboratory",
-        "human cells microscope",
-        "twin embryo biology"
-      ]
-    },
-    {
-      "topic": "The Sleeping Army — 8,000 Soldiers Buried Alive by Their Own Emperor",
-      "teaser": "An emperor ordered 8,000 life-sized soldiers buried underground with him — and each one has a completely unique face, as if copied from a real person.",
-      "video_title": "8,000 Soldiers Buried Alive for One Emperor",
-      "video_description": "China's Terracotta Army was created around 210 BCE for Emperor Qin Shi Huang's afterlife. Each of the 8,000 figures has a distinct face, and the tomb they guard has never been fully excavated — because the booby traps inside may still be active.",
-      "tags": [
-        "terracottaarmy",
-        "qinshihuang",
-        "ancientchina",
-        "archaeology",
-        "history",
-        "emperor",
-        "worldwonders",
-        "shorts",
-        "viral",
-        "trending"
-      ],
-      "script": "He buried 8,000 soldiers underground — each one with a different face, as if sculpted from a real human being. Emperor Qin Shi Huang built his terracotta army in 210 BCE to guard him in the afterlife. But the tomb at the center has never been opened. Ancient texts describe rivers of flowing mercury inside, and sensors confirm toxic mercury vapor still surrounds it today. Archaeologists are afraid to dig. The emperor has been waiting 2,200 years. The real question is — what exactly was he trying to protect?",
-      "visual_keywords": [
-        "terracotta warriors pit",
-        "ancient China excavation",
-        "emperor tomb archaeology",
-        "clay soldier face closeup"
-      ]
-    },
-    {
-      "topic": "The Wound That Showed Science Was Wrong — Phineas Gage",
-      "teaser": "A metal rod shot straight through a man's skull in 1848 — he survived, walked away, and talked normally — but the man who came back was a completely different person.",
-      "video_title": "A Rod Through His Skull Changed Who He Was",
-      "video_description": "In 1848, railroad worker Phineas Gage survived a 3-foot iron rod passing through his frontal lobe. His memory and speech were intact — but his personality was permanently destroyed. His case rewrote everything science believed about identity and the brain.",
-      "tags": [
-        "phineasgage",
-        "brain",
-        "neuroscience",
-        "frontalLobe",
-        "medicalhistory",
-        "psychology",
-        "humanmind",
-        "shorts",
-        "viral",
+        "facts",
         "didyouknow"
       ],
-      "script": "In 1848, a 3-foot iron rod shot straight through Phineas Gage's skull and landed 25 meters away — and he sat up, spoke calmly, and walked to the doctor himself. His memory was perfect. His speech was perfect. But within weeks, everyone who knew him said the same thing: Gage was no longer Gage. He became impulsive, profane, unreliable — a stranger in his own body. His case proved for the first time that personality lives in a specific part of the brain. Destroy that part — and who exactly survives?",
+      "script": "Two men who had never met showed up to their reunion wearing the exact same outfit. James Lewis and James Springer were identical twins separated at birth in 1940. Reunited at age 39, they discovered both had married a woman named Linda, divorced her, then married a woman named Betty. Both owned a dog named Toy. Both drove the same model Chevrolet. Both had a son named James Alan. Scientists still can't fully explain how two strangers lived one life. So — is free will even real?",
       "visual_keywords": [
-        "human brain anatomy",
-        "skull x-ray",
-        "19th century medicine",
-        "frontal lobe diagram"
+        "identical twins",
+        "DNA double helix",
+        "genetics laboratory",
+        "two men together",
+        "nature vs nurture"
+      ]
+    },
+    {
+      "topic": "The Dyatlov Pass — Nine Hikers Died Running From Their Own Tent",
+      "teaser": "Nine experienced hikers cut their tent open from the inside in the middle of the night and ran barefoot into minus-30 blizzard — and no one knows why.",
+      "video_title": "9 Expert Hikers Ran Barefoot Into a Blizzard to Die",
+      "video_description": "In February 1959, nine seasoned Soviet hikers sliced their tent open from the inside at 2 a.m. and fled into minus-30°C conditions with no shoes or coats. They were all found dead. Some had fractured skulls and broken ribs with no external wounds. The Soviet government classified the files for 30 years.",
+      "tags": [
+        "dyatlovpass",
+        "unsolvedmystery",
+        "coldcase",
+        "soviethistory",
+        "mountainmystery",
+        "truecrime",
+        "shorts",
+        "viral",
+        "trending",
+        "facts"
+      ],
+      "script": "Nine expert hikers cut their tent open from the inside at 2 a.m. and ran barefoot into a minus-30 blizzard. This was February 1959 in the Soviet Ural Mountains. All nine died. When rescuers found them weeks later, some had fractured skulls and shattered ribs — but zero external wounds, as if the force came from inside their bodies. One woman was missing her tongue. The Soviet government buried the files for 30 years. We still don't know what they ran from.",
+      "visual_keywords": [
+        "snowy mountain at night",
+        "abandoned tent snow",
+        "blizzard wilderness",
+        "Soviet Ural mountains",
+        "cold dark forest"
+      ]
+    },
+    {
+      "topic": "The Algorithm That Predicted Cancer Before Doctors — Google DeepMind Mammogram",
+      "teaser": "An AI spotted breast cancer in a scan that two separate doctors had already cleared as healthy — years before any symptom appeared.",
+      "video_title": "AI Found Cancer Doctors Said Wasn't There",
+      "video_description": "In 2020, Google DeepMind's AI system outperformed radiologists at detecting breast cancer from mammograms, reducing false negatives by 9.4% in U.S. trials. In several cases, the AI flagged cancers that multiple human doctors had already declared clean. It's raising a question medicine has never had to answer before.",
+      "tags": [
+        "deepmind",
+        "AIcancer",
+        "medicalai",
+        "breastcancer",
+        "futureofmedicine",
+        "artificialintelligence",
+        "shorts",
+        "viral",
+        "trending",
+        "facts"
+      ],
+      "script": "A patient's scan was checked by two doctors. Both said: no cancer. The AI disagreed. It was cancer. In 2020, Google DeepMind's system screened thousands of mammograms and outperformed trained radiologists — cutting missed diagnoses by 9.4%. It found tumors invisible to human eyes, years before symptoms. Now hospitals face a question they've never had to answer: if the AI says yes and the doctor says no, who do you trust? And what happens when the AI is right?",
+      "visual_keywords": [
+        "mammogram scan",
+        "AI medical technology",
+        "radiology screen",
+        "cancer detection",
+        "hospital laboratory"
+      ]
+    },
+    {
+      "topic": "The Man Who Bought a Country — Ernest Hemingway's Island",
+      "teaser": "A private individual once legally purchased an entire sovereign island nation for less than the price of a mid-range car.",
+      "video_title": "Someone Actually Bought an Entire Country",
+      "video_description": "In 1967, Paddy Roy Bates occupied Roughs Tower, an abandoned British naval platform in the North Sea, and declared it the sovereign nation of Sealand. It has its own passports, currency, and constitution. Courts in multiple countries have ruled they have no jurisdiction over it. It's still a nation today.",
+      "tags": [
+        "sealand",
+        "micronation",
+        "sovereignstate",
+        "strangehistory",
+        "northsea",
+        "worldfacts",
+        "shorts",
+        "viral",
+        "trending",
+        "didyouknow"
+      ],
+      "script": "In 1967, a former British army major sailed to an abandoned World War II gun platform seven miles off the English coast, fired warning shots at the Royal Navy when they approached, and declared himself king of a new country. Sealand has its own flag, passports, currency, and constitution. A German court ruled Britain had zero legal authority over it. When someone tried to stage a coup in 1978, the king literally parachuted back in to retake his throne. It is still a nation today.",
+      "visual_keywords": [
+        "offshore sea platform",
+        "North Sea ocean fort",
+        "micronation flag",
+        "abandoned military platform",
+        "ocean fortress"
       ]
     }
-  ],
-  "candidate": {
-    "topic": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth",
-    "teaser": "There's a vault buried deep in Arctic ice holding the last copies of nearly every plant on Earth — and it just quietly saved its first civilization.",
-    "video_title": "The Vault That Could Restart Life on Earth",
-    "video_description": "The Doomsday Seed Vault — Arctic Backup for All Life on Earth\n\n#svalbard #seedvault #doomsday #arctic #globalwarming",
-    "tags": [
-      "svalbard",
-      "seedvault",
-      "doomsday",
-      "arctic",
-      "globalwarming",
-      "agriculture",
-      "survival",
-      "shorts",
-      "viral",
-      "facts"
-    ],
-    "script": "In 2015, a vault buried inside an Arctic mountain was cracked open for the first time in history — not as a test, but as a real emergency. Syria had collapsed into war, and scientists needed their own seeds back just to survive. The Svalbard Global Seed Vault sits 130 meters deep inside a Norwegian mountain, holding 1.3 million seed varieties from 193 countries. It was designed for the end of the world. It was needed far sooner. So the question is — what happens when it runs out of room?",
-    "visual_keywords": [
-      "arctic vault entrance",
-      "seed storage frozen",
-      "Norway mountain snow",
-      "agriculture seeds closeup"
-    ]
-  },
-  "hashtag_options": [
-    "svalbard",
-    "seedvault",
-    "doomsday",
-    "arctic",
-    "globalwarming",
-    "agriculture",
-    "survival",
-    "shorts",
-    "viral",
-    "facts"
-  ],
-  "hashtag_message_id": 445,
-  "selected_hashtags": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "hashtag_started_at": "2026-12-05T17:24:43.966711+00:00",
-  "video_file_id": "BAACAgQAAxkDAAIBv2sV0NT0-j1UsAN0hVAT_B5xHYbPAAJ_HQACXkixUODvqlP18XMyPQQ",
-  "review_started_at": "2026-12-06T21:17:08.981822+00:00",
-  "attempts": 1
+  ]
 }
