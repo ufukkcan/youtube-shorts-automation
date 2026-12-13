@@ -3,7 +3,7 @@
   "trigger_date": "2026-12-11",
   "message_id": 450,
   "created_at": "2026-12-11T20:22:19.909243+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "The Voynich Manuscript — Undeciphered Book No One Can Read",
@@ -135,5 +135,46 @@
         "ocean fortress"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "The Voynich Manuscript — Undeciphered Book No One Can Read",
+    "teaser": "A 600-year-old book exists that no linguist, codebreaker, or AI has ever been able to read — and it might not even be a language.",
+    "video_title": "The Book No Human Has Ever Been Able to Read",
+    "video_description": "The Voynich Manuscript is a 240-page illustrated book written in an unknown script that has defeated every cryptographer, linguist, and AI system ever pointed at it. Carbon-dated to the early 1400s, it may be the world's greatest unsolved puzzle — or the greatest hoax.",
+    "tags": [
+      "voynichmanuscript",
+      "unsolvedmystery",
+      "ancientbooks",
+      "cryptography",
+      "historymystery",
+      "medievalhistory",
+      "shorts",
+      "viral",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "This 600-year-old book has been read by zero people — ever. The Voynich Manuscript, carbon-dated to 1404, is 240 pages of dense, flowing text with detailed illustrations of unknown plants, naked figures, and star charts. NSA codebreakers cracked Nazi Enigma. They couldn't crack this. Every linguist, every AI model, every genius pointed at it has failed. Some think it's a lost language. Others think it's an elaborate hoax. The scary part? Nobody can prove either.",
+    "visual_keywords": [
+      "ancient manuscript",
+      "medieval book",
+      "mysterious writing",
+      "old parchment",
+      "cryptography symbols"
+    ]
+  },
+  "hashtag_options": [
+    "voynichmanuscript",
+    "unsolvedmystery",
+    "ancientbooks",
+    "cryptography",
+    "historymystery",
+    "medievalhistory",
+    "shorts",
+    "viral",
+    "facts",
+    "didyouknow"
+  ],
+  "hashtag_message_id": 451,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-13T02:15:36.228900+00:00"
 }
