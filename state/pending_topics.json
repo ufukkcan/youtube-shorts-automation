@@ -1,9 +1,9 @@
 {
   "batch_id": "20261211-2022",
   "trigger_date": "2026-12-11",
-  "message_id": 450,
+  "message_id": 453,
   "created_at": "2026-12-11T20:22:19.909243+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Voynich Manuscript — Undeciphered Book No One Can Read",
@@ -140,7 +140,7 @@
     "topic": "The Voynich Manuscript — Undeciphered Book No One Can Read",
     "teaser": "A 600-year-old book exists that no linguist, codebreaker, or AI has ever been able to read — and it might not even be a language.",
     "video_title": "The Book No Human Has Ever Been Able to Read",
-    "video_description": "The Voynich Manuscript is a 240-page illustrated book written in an unknown script that has defeated every cryptographer, linguist, and AI system ever pointed at it. Carbon-dated to the early 1400s, it may be the world's greatest unsolved puzzle — or the greatest hoax.",
+    "video_description": "The Voynich Manuscript — Undeciphered Book No One Can Read\n\n#voynichmanuscript #unsolvedmystery #ancientbooks #cryptography #historymystery",
     "tags": [
       "voynichmanuscript",
       "unsolvedmystery",
@@ -175,6 +175,15 @@
     "didyouknow"
   ],
   "hashtag_message_id": 451,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-13T02:15:36.228900+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-13T02:15:36.228900+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIBxWsfiXPEzITwnf4CtTyHLtWiSIIRAAKAIQACW_r4UAvnh2fSEr-2PQQ",
+  "review_started_at": "2026-12-14T06:15:15.553442+00:00",
+  "attempts": 1
 }
