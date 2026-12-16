@@ -1,189 +1,134 @@
 {
-  "batch_id": "20261211-2022",
-  "trigger_date": "2026-12-11",
-  "message_id": 453,
-  "created_at": "2026-12-11T20:22:19.909243+00:00",
-  "status": "done",
+  "batch_id": "20261216-1932",
+  "trigger_date": "2026-12-16",
+  "message_id": 456,
+  "created_at": "2026-12-16T19:32:15.605498+00:00",
+  "status": "pending",
   "candidates": [
     {
-      "topic": "The Voynich Manuscript — Undeciphered Book No One Can Read",
-      "teaser": "A 600-year-old book exists that no linguist, codebreaker, or AI has ever been able to read — and it might not even be a language.",
-      "video_title": "The Book No Human Has Ever Been Able to Read",
-      "video_description": "The Voynich Manuscript is a 240-page illustrated book written in an unknown script that has defeated every cryptographer, linguist, and AI system ever pointed at it. Carbon-dated to the early 1400s, it may be the world's greatest unsolved puzzle — or the greatest hoax.",
+      "topic": "The Blind Man Who Sees With Sound — Daniel Kish",
+      "teaser": "He lost both eyes as a baby — yet today he rides a bike alone through traffic, and science still can't fully explain how.",
+      "video_title": "The Blind Man Who Navigates Like a Bat",
+      "video_description": "Daniel Kish lost both eyes before his first birthday, yet taught himself to 'see' by clicking his tongue. Neuroscientists confirmed his visual cortex activates exactly like a sighted person's. He now teaches the same skill to thousands of blind children worldwide.",
       "tags": [
-        "voynichmanuscript",
-        "unsolvedmystery",
-        "ancientbooks",
-        "cryptography",
-        "historymystery",
-        "medievalhistory",
+        "danielkish",
+        "echolocation",
+        "blindness",
+        "humanbrain",
+        "neuroscience",
+        "superability",
         "shorts",
         "viral",
         "facts",
         "didyouknow"
       ],
-      "script": "This 600-year-old book has been read by zero people — ever. The Voynich Manuscript, carbon-dated to 1404, is 240 pages of dense, flowing text with detailed illustrations of unknown plants, naked figures, and star charts. NSA codebreakers cracked Nazi Enigma. They couldn't crack this. Every linguist, every AI model, every genius pointed at it has failed. Some think it's a lost language. Others think it's an elaborate hoax. The scary part? Nobody can prove either.",
+      "script": "He has no eyes — both were removed before he turned one. Yet Daniel Kish rides a bicycle through traffic, hikes mountain trails, and navigates cities completely alone. He taught himself to click his tongue and listen to the echo bouncing off walls, cars, and trees. Brain scans revealed something impossible: his visual cortex lights up exactly like a sighted person's. He literally built a second form of vision from silence. He now teaches this to blind children worldwide. So what else is the brain quietly capable of that we haven't discovered yet?",
       "visual_keywords": [
-        "ancient manuscript",
-        "medieval book",
-        "mysterious writing",
-        "old parchment",
-        "cryptography symbols"
+        "blind person walking city",
+        "brain scan neuroscience",
+        "echolocation sound waves",
+        "bicycle street navigation"
       ]
     },
     {
-      "topic": "The Identical Strangers — Jim Twins Separated at Birth",
-      "teaser": "Two strangers met at age 39 and discovered they had lived almost the exact same life — without ever knowing each other existed.",
-      "video_title": "Two Men Lived the Same Life Without Ever Meeting",
-      "video_description": "The Jim Twins — James Lewis and James Springer — were identical twins separated at birth and reunited at 39. They had the same name, married women with the same names, drove the same car model, and had dogs with the same name. Their story reshaped how scientists think about genetics vs. environment.",
+      "topic": "The River That Runs Two Colors and Never Mixes — Confluence of the Rio Negro and Amazon",
+      "teaser": "Two massive rivers collide in the Amazon and flow side by side for miles — but their waters refuse to touch each other.",
+      "video_title": "Two Rivers That Flow Together But Never Mix",
+      "video_description": "Where the Rio Negro meets the Amazon River near Manaus, Brazil, the dark black water and sandy brown water run parallel for over six kilometers without blending. The difference in temperature, density, and speed keeps them apart. It's one of the most visually stunning natural phenomena on Earth.",
       "tags": [
-        "jimtwins",
-        "identicaltwins",
-        "separatedatbirth",
-        "genetics",
-        "humanpsychology",
-        "sciencefacts",
+        "amazonriver",
+        "rionegro",
+        "brazil",
+        "nature",
+        "rivers",
+        "naturalwonders",
+        "shorts",
+        "viral",
+        "trending",
+        "facts"
+      ],
+      "script": "Two of the world's largest rivers crash into each other near Manaus, Brazil — and then refuse to mix. The Rio Negro runs jet black; the Amazon runs sandy brown. For six kilometers they flow side by side in a perfect, razor-sharp line. No blending. No merging. The reason: their temperatures differ by four degrees, their speeds differ by nearly double, and their densities are completely mismatched. They are physically incompatible. Scientists knew this for decades, but seeing it still looks like a glitch in reality. Nature draws cleaner borders than any government ever has.",
+      "visual_keywords": [
+        "Rio Negro Amazon confluence",
+        "two color river Brazil",
+        "Manaus river meeting",
+        "Amazon river aerial view"
+      ]
+    },
+    {
+      "topic": "The Clockless Room Experiment — Michel Siffre and the Broken Internal Clock",
+      "teaser": "A scientist locked himself underground with no clock, no sunlight, and no contact — what his body did next rewrote everything we knew about time.",
+      "video_title": "He Lived Underground With No Clock — His Body Broke",
+      "video_description": "In 1962, French scientist Michel Siffre spent two months alone in a glacier cave with no clocks, no sunlight, and no outside contact. When he emerged, he believed only 34 days had passed. His internal clock had stretched time by nearly double, revealing that the human brain without light cues operates on a cycle far longer than 24 hours.",
+      "tags": [
+        "michelsiffre",
+        "circadianrhythm",
+        "humanbody",
+        "timepercep",
+        "scienceexperiment",
+        "underground",
+        "shorts",
+        "viral",
+        "didyouknow",
+        "facts"
+      ],
+      "script": "He climbed into a glacier cave in 1962 and sealed himself inside with no clock, no sunlight, and no contact with the outside world. French scientist Michel Siffre planned to stay two months. When researchers finally pulled him out, he was confused — he thought only 34 days had passed. His body had stretched time by nearly double. Without light, his internal clock silently shifted to a 48-hour cycle. He wasn't sleeping more — he just stopped being human in the way we understand it. How much of your sense of time right now is just an illusion?",
+      "visual_keywords": [
+        "underground cave darkness",
+        "scientist alone cave",
+        "circadian rhythm sleep",
+        "glacier cave exploration"
+      ]
+    },
+    {
+      "topic": "The Language With No Word for Numbers — Pirahã Tribe",
+      "teaser": "There is a tribe in the Amazon that has no words for any number — not one, not two, not ten — and their brains process the world completely differently because of it.",
+      "video_title": "The Tribe That Has No Word for Any Number",
+      "video_description": "The Pirahã people of the Amazon have no words for specific numbers — only rough concepts of 'few' and 'many.' When linguist Daniel Everett lived with them for years, he found they couldn't reliably distinguish between groups of two and three objects. Their language, unique in the world, challenged the foundational theory that all human languages share the same underlying structure.",
+      "tags": [
+        "piraha",
+        "amazontribe",
+        "linguistics",
+        "language",
+        "humanbrain",
+        "cognition",
+        "shorts",
+        "viral",
+        "trending",
+        "didyouknow"
+      ],
+      "script": "Deep in the Amazon lives a tribe with no word for one, no word for two, and no word for any number at all. The Pirahã people use only rough ideas — 'a few' or 'many.' When linguist Daniel Everett showed them two objects next to three objects, they consistently couldn't tell the difference. Their language has no counting, no colors, no time words beyond 'now.' And when researchers tested their memory, they found something extraordinary: without number words, the brain literally cannot hold precise quantities. Language doesn't just describe your world. It decides what your world contains.",
+      "visual_keywords": [
+        "Amazon tribe village",
+        "indigenous people Brazil",
+        "language linguistics abstract",
+        "counting objects hands"
+      ]
+    },
+    {
+      "topic": "The Star That Should Not Exist — Methuselah Star HD 140283",
+      "teaser": "Astronomers found a star that is older than the universe itself — and they still haven't been able to fully explain it away.",
+      "video_title": "The Star That's Older Than the Universe",
+      "video_description": "HD 140283, nicknamed the Methuselah Star, was calculated to be approximately 14.5 billion years old — roughly 500 million years older than the universe's accepted age of 13.8 billion years. Astronomers have refined the margin of error to make the numbers technically compatible, but the star remains one of the most uncomfortable anomalies in modern cosmology.",
+      "tags": [
+        "methuselahstar",
+        "HD140283",
+        "universe",
+        "astronomy",
+        "cosmology",
+        "space",
         "shorts",
         "viral",
         "facts",
-        "didyouknow"
+        "trending"
       ],
-      "script": "Two men who had never met showed up to their reunion wearing the exact same outfit. James Lewis and James Springer were identical twins separated at birth in 1940. Reunited at age 39, they discovered both had married a woman named Linda, divorced her, then married a woman named Betty. Both owned a dog named Toy. Both drove the same model Chevrolet. Both had a son named James Alan. Scientists still can't fully explain how two strangers lived one life. So — is free will even real?",
+      "script": "In 2013, NASA measured a star just 190 light-years away and got a result that broke physics. HD 140283 — the Methuselah Star — came back at 14.5 billion years old. The universe is only 13.8 billion years old. This star is older than everything that exists. Scientists adjusted the margin of error to make the numbers technically overlap, but the anomaly never disappeared. It sits there, quietly, in our own cosmic backyard. Either our measurement of the universe's age is wrong, our measurement of the star is wrong — or something happened before the Big Bang. Astronomers have never fully agreed on which.",
       "visual_keywords": [
-        "identical twins",
-        "DNA double helix",
-        "genetics laboratory",
-        "two men together",
-        "nature vs nurture"
-      ]
-    },
-    {
-      "topic": "The Dyatlov Pass — Nine Hikers Died Running From Their Own Tent",
-      "teaser": "Nine experienced hikers cut their tent open from the inside in the middle of the night and ran barefoot into minus-30 blizzard — and no one knows why.",
-      "video_title": "9 Expert Hikers Ran Barefoot Into a Blizzard to Die",
-      "video_description": "In February 1959, nine seasoned Soviet hikers sliced their tent open from the inside at 2 a.m. and fled into minus-30°C conditions with no shoes or coats. They were all found dead. Some had fractured skulls and broken ribs with no external wounds. The Soviet government classified the files for 30 years.",
-      "tags": [
-        "dyatlovpass",
-        "unsolvedmystery",
-        "coldcase",
-        "soviethistory",
-        "mountainmystery",
-        "truecrime",
-        "shorts",
-        "viral",
-        "trending",
-        "facts"
-      ],
-      "script": "Nine expert hikers cut their tent open from the inside at 2 a.m. and ran barefoot into a minus-30 blizzard. This was February 1959 in the Soviet Ural Mountains. All nine died. When rescuers found them weeks later, some had fractured skulls and shattered ribs — but zero external wounds, as if the force came from inside their bodies. One woman was missing her tongue. The Soviet government buried the files for 30 years. We still don't know what they ran from.",
-      "visual_keywords": [
-        "snowy mountain at night",
-        "abandoned tent snow",
-        "blizzard wilderness",
-        "Soviet Ural mountains",
-        "cold dark forest"
-      ]
-    },
-    {
-      "topic": "The Algorithm That Predicted Cancer Before Doctors — Google DeepMind Mammogram",
-      "teaser": "An AI spotted breast cancer in a scan that two separate doctors had already cleared as healthy — years before any symptom appeared.",
-      "video_title": "AI Found Cancer Doctors Said Wasn't There",
-      "video_description": "In 2020, Google DeepMind's AI system outperformed radiologists at detecting breast cancer from mammograms, reducing false negatives by 9.4% in U.S. trials. In several cases, the AI flagged cancers that multiple human doctors had already declared clean. It's raising a question medicine has never had to answer before.",
-      "tags": [
-        "deepmind",
-        "AIcancer",
-        "medicalai",
-        "breastcancer",
-        "futureofmedicine",
-        "artificialintelligence",
-        "shorts",
-        "viral",
-        "trending",
-        "facts"
-      ],
-      "script": "A patient's scan was checked by two doctors. Both said: no cancer. The AI disagreed. It was cancer. In 2020, Google DeepMind's system screened thousands of mammograms and outperformed trained radiologists — cutting missed diagnoses by 9.4%. It found tumors invisible to human eyes, years before symptoms. Now hospitals face a question they've never had to answer: if the AI says yes and the doctor says no, who do you trust? And what happens when the AI is right?",
-      "visual_keywords": [
-        "mammogram scan",
-        "AI medical technology",
-        "radiology screen",
-        "cancer detection",
-        "hospital laboratory"
-      ]
-    },
-    {
-      "topic": "The Man Who Bought a Country — Ernest Hemingway's Island",
-      "teaser": "A private individual once legally purchased an entire sovereign island nation for less than the price of a mid-range car.",
-      "video_title": "Someone Actually Bought an Entire Country",
-      "video_description": "In 1967, Paddy Roy Bates occupied Roughs Tower, an abandoned British naval platform in the North Sea, and declared it the sovereign nation of Sealand. It has its own passports, currency, and constitution. Courts in multiple countries have ruled they have no jurisdiction over it. It's still a nation today.",
-      "tags": [
-        "sealand",
-        "micronation",
-        "sovereignstate",
-        "strangehistory",
-        "northsea",
-        "worldfacts",
-        "shorts",
-        "viral",
-        "trending",
-        "didyouknow"
-      ],
-      "script": "In 1967, a former British army major sailed to an abandoned World War II gun platform seven miles off the English coast, fired warning shots at the Royal Navy when they approached, and declared himself king of a new country. Sealand has its own flag, passports, currency, and constitution. A German court ruled Britain had zero legal authority over it. When someone tried to stage a coup in 1978, the king literally parachuted back in to retake his throne. It is still a nation today.",
-      "visual_keywords": [
-        "offshore sea platform",
-        "North Sea ocean fort",
-        "micronation flag",
-        "abandoned military platform",
-        "ocean fortress"
+        "ancient star space",
+        "Milky Way galaxy deep space",
+        "telescope observatory stars",
+        "universe age cosmology"
       ]
     }
-  ],
-  "candidate": {
-    "topic": "The Voynich Manuscript — Undeciphered Book No One Can Read",
-    "teaser": "A 600-year-old book exists that no linguist, codebreaker, or AI has ever been able to read — and it might not even be a language.",
-    "video_title": "The Book No Human Has Ever Been Able to Read",
-    "video_description": "The Voynich Manuscript — Undeciphered Book No One Can Read\n\n#voynichmanuscript #unsolvedmystery #ancientbooks #cryptography #historymystery",
-    "tags": [
-      "voynichmanuscript",
-      "unsolvedmystery",
-      "ancientbooks",
-      "cryptography",
-      "historymystery",
-      "medievalhistory",
-      "shorts",
-      "viral",
-      "facts",
-      "didyouknow"
-    ],
-    "script": "This 600-year-old book has been read by zero people — ever. The Voynich Manuscript, carbon-dated to 1404, is 240 pages of dense, flowing text with detailed illustrations of unknown plants, naked figures, and star charts. NSA codebreakers cracked Nazi Enigma. They couldn't crack this. Every linguist, every AI model, every genius pointed at it has failed. Some think it's a lost language. Others think it's an elaborate hoax. The scary part? Nobody can prove either.",
-    "visual_keywords": [
-      "ancient manuscript",
-      "medieval book",
-      "mysterious writing",
-      "old parchment",
-      "cryptography symbols"
-    ]
-  },
-  "hashtag_options": [
-    "voynichmanuscript",
-    "unsolvedmystery",
-    "ancientbooks",
-    "cryptography",
-    "historymystery",
-    "medievalhistory",
-    "shorts",
-    "viral",
-    "facts",
-    "didyouknow"
-  ],
-  "hashtag_message_id": 451,
-  "selected_hashtags": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "hashtag_started_at": "2026-12-13T02:15:36.228900+00:00",
-  "video_file_id": "BAACAgQAAxkDAAIBxWsfiXPEzITwnf4CtTyHLtWiSIIRAAKAIQACW_r4UAvnh2fSEr-2PQQ",
-  "review_started_at": "2026-12-14T06:15:15.553442+00:00",
-  "attempts": 1
+  ]
 }
