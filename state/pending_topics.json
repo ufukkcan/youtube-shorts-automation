@@ -3,7 +3,7 @@
   "trigger_date": "2026-12-16",
   "message_id": 456,
   "created_at": "2026-12-16T19:32:15.605498+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "The Blind Man Who Sees With Sound — Daniel Kish",
@@ -130,5 +130,45 @@
         "universe age cosmology"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "The Blind Man Who Sees With Sound — Daniel Kish",
+    "teaser": "He lost both eyes as a baby — yet today he rides a bike alone through traffic, and science still can't fully explain how.",
+    "video_title": "The Blind Man Who Navigates Like a Bat",
+    "video_description": "Daniel Kish lost both eyes before his first birthday, yet taught himself to 'see' by clicking his tongue. Neuroscientists confirmed his visual cortex activates exactly like a sighted person's. He now teaches the same skill to thousands of blind children worldwide.",
+    "tags": [
+      "danielkish",
+      "echolocation",
+      "blindness",
+      "humanbrain",
+      "neuroscience",
+      "superability",
+      "shorts",
+      "viral",
+      "facts",
+      "didyouknow"
+    ],
+    "script": "He has no eyes — both were removed before he turned one. Yet Daniel Kish rides a bicycle through traffic, hikes mountain trails, and navigates cities completely alone. He taught himself to click his tongue and listen to the echo bouncing off walls, cars, and trees. Brain scans revealed something impossible: his visual cortex lights up exactly like a sighted person's. He literally built a second form of vision from silence. He now teaches this to blind children worldwide. So what else is the brain quietly capable of that we haven't discovered yet?",
+    "visual_keywords": [
+      "blind person walking city",
+      "brain scan neuroscience",
+      "echolocation sound waves",
+      "bicycle street navigation"
+    ]
+  },
+  "hashtag_options": [
+    "danielkish",
+    "echolocation",
+    "blindness",
+    "humanbrain",
+    "neuroscience",
+    "superability",
+    "shorts",
+    "viral",
+    "facts",
+    "didyouknow"
+  ],
+  "hashtag_message_id": 457,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-17T18:47:27.988935+00:00"
 }
