@@ -1,9 +1,9 @@
 {
   "batch_id": "20261216-1932",
   "trigger_date": "2026-12-16",
-  "message_id": 456,
+  "message_id": 459,
   "created_at": "2026-12-16T19:32:15.605498+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Blind Man Who Sees With Sound — Daniel Kish",
@@ -135,7 +135,7 @@
     "topic": "The Blind Man Who Sees With Sound — Daniel Kish",
     "teaser": "He lost both eyes as a baby — yet today he rides a bike alone through traffic, and science still can't fully explain how.",
     "video_title": "The Blind Man Who Navigates Like a Bat",
-    "video_description": "Daniel Kish lost both eyes before his first birthday, yet taught himself to 'see' by clicking his tongue. Neuroscientists confirmed his visual cortex activates exactly like a sighted person's. He now teaches the same skill to thousands of blind children worldwide.",
+    "video_description": "The Blind Man Who Sees With Sound — Daniel Kish\n\n#danielkish #echolocation #blindness #humanbrain #neuroscience",
     "tags": [
       "danielkish",
       "echolocation",
@@ -169,6 +169,15 @@
     "didyouknow"
   ],
   "hashtag_message_id": 457,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-17T18:47:27.988935+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-17T18:47:27.988935+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIBy2sle2sCMfY6w0dA7cdQ1I7GYBDFAAJyIQAClksoUS5119EPDGaOPQQ",
+  "review_started_at": "2026-12-18T18:29:00.017976+00:00",
+  "attempts": 1
 }
