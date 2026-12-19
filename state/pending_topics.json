@@ -1,183 +1,134 @@
 {
-  "batch_id": "20261216-1932",
-  "trigger_date": "2026-12-16",
-  "message_id": 459,
-  "created_at": "2026-12-16T19:32:15.605498+00:00",
-  "status": "done",
+  "batch_id": "20261219-2018",
+  "trigger_date": "2026-12-19",
+  "message_id": 462,
+  "created_at": "2026-12-19T20:18:53.921326+00:00",
+  "status": "pending",
   "candidates": [
     {
-      "topic": "The Blind Man Who Sees With Sound — Daniel Kish",
-      "teaser": "He lost both eyes as a baby — yet today he rides a bike alone through traffic, and science still can't fully explain how.",
-      "video_title": "The Blind Man Who Navigates Like a Bat",
-      "video_description": "Daniel Kish lost both eyes before his first birthday, yet taught himself to 'see' by clicking his tongue. Neuroscientists confirmed his visual cortex activates exactly like a sighted person's. He now teaches the same skill to thousands of blind children worldwide.",
+      "topic": "The Vantablack Monopoly — One Man Owns the Darkest Color",
+      "teaser": "A single artist made it illegal for anyone else on Earth to use the world's darkest color — and the art world went to war over it.",
+      "video_title": "One Man Made a Color Illegal to Use",
+      "video_description": "Vantablack absorbs 99.965% of all light — and artist Anish Kapoor holds the exclusive rights to use it in art. This sparked one of the most bizarre feuds in modern art history. Another artist created the world's pinkest pink in retaliation, and banned Kapoor from ever using it.",
       "tags": [
-        "danielkish",
-        "echolocation",
-        "blindness",
-        "humanbrain",
-        "neuroscience",
-        "superability",
+        "vantablack",
+        "anishkapoor",
+        "art",
+        "color",
+        "modernart",
+        "artworld",
+        "sciencefacts",
         "shorts",
         "viral",
-        "facts",
-        "didyouknow"
+        "facts"
       ],
-      "script": "He has no eyes — both were removed before he turned one. Yet Daniel Kish rides a bicycle through traffic, hikes mountain trails, and navigates cities completely alone. He taught himself to click his tongue and listen to the echo bouncing off walls, cars, and trees. Brain scans revealed something impossible: his visual cortex lights up exactly like a sighted person's. He literally built a second form of vision from silence. He now teaches this to blind children worldwide. So what else is the brain quietly capable of that we haven't discovered yet?",
+      "script": "One man made it a crime for any other artist to use an entire color. Vantablack absorbs 99.965% of all light — it doesn't look like a surface, it looks like a hole in reality. In 2016, artist Anish Kapoor bought exclusive rights to use it. So another artist, Stuart Semple, created the world's pinkest pink — and legally banned Kapoor from buying it. Is owning a color even something that should be possible?",
       "visual_keywords": [
-        "blind person walking city",
-        "brain scan neuroscience",
-        "echolocation sound waves",
-        "bicycle street navigation"
+        "vantablack dark surface",
+        "black hole optical illusion",
+        "abstract modern art",
+        "color pigment powder"
       ]
     },
     {
-      "topic": "The River That Runs Two Colors and Never Mixes — Confluence of the Rio Negro and Amazon",
-      "teaser": "Two massive rivers collide in the Amazon and flow side by side for miles — but their waters refuse to touch each other.",
-      "video_title": "Two Rivers That Flow Together But Never Mix",
-      "video_description": "Where the Rio Negro meets the Amazon River near Manaus, Brazil, the dark black water and sandy brown water run parallel for over six kilometers without blending. The difference in temperature, density, and speed keeps them apart. It's one of the most visually stunning natural phenomena on Earth.",
+      "topic": "The Corpse Flower Bloom Window — 48 Hours Every Decade",
+      "teaser": "There's a flower that only blooms for 48 hours every ten years — and when it does, people line up for miles just to experience something deeply unpleasant.",
+      "video_title": "This Flower Blooms Once a Decade — For 48 Hours",
+      "video_description": "The corpse flower, or Amorphophallus titanum, can take up to 10 years between blooms. When it finally opens, it lasts only 48 hours and releases a smell comparable to rotting flesh to attract insects. Crowds of thousands gather worldwide just to witness it.",
       "tags": [
-        "amazonriver",
-        "rionegro",
-        "brazil",
+        "corpseflower",
+        "rarestflower",
+        "botanics",
         "nature",
-        "rivers",
-        "naturalwonders",
+        "plantscience",
+        "biology",
+        "naturefacts",
         "shorts",
         "viral",
-        "trending",
-        "facts"
-      ],
-      "script": "Two of the world's largest rivers crash into each other near Manaus, Brazil — and then refuse to mix. The Rio Negro runs jet black; the Amazon runs sandy brown. For six kilometers they flow side by side in a perfect, razor-sharp line. No blending. No merging. The reason: their temperatures differ by four degrees, their speeds differ by nearly double, and their densities are completely mismatched. They are physically incompatible. Scientists knew this for decades, but seeing it still looks like a glitch in reality. Nature draws cleaner borders than any government ever has.",
-      "visual_keywords": [
-        "Rio Negro Amazon confluence",
-        "two color river Brazil",
-        "Manaus river meeting",
-        "Amazon river aerial view"
-      ]
-    },
-    {
-      "topic": "The Clockless Room Experiment — Michel Siffre and the Broken Internal Clock",
-      "teaser": "A scientist locked himself underground with no clock, no sunlight, and no contact — what his body did next rewrote everything we knew about time.",
-      "video_title": "He Lived Underground With No Clock — His Body Broke",
-      "video_description": "In 1962, French scientist Michel Siffre spent two months alone in a glacier cave with no clocks, no sunlight, and no outside contact. When he emerged, he believed only 34 days had passed. His internal clock had stretched time by nearly double, revealing that the human brain without light cues operates on a cycle far longer than 24 hours.",
-      "tags": [
-        "michelsiffre",
-        "circadianrhythm",
-        "humanbody",
-        "timepercep",
-        "scienceexperiment",
-        "underground",
-        "shorts",
-        "viral",
-        "didyouknow",
-        "facts"
-      ],
-      "script": "He climbed into a glacier cave in 1962 and sealed himself inside with no clock, no sunlight, and no contact with the outside world. French scientist Michel Siffre planned to stay two months. When researchers finally pulled him out, he was confused — he thought only 34 days had passed. His body had stretched time by nearly double. Without light, his internal clock silently shifted to a 48-hour cycle. He wasn't sleeping more — he just stopped being human in the way we understand it. How much of your sense of time right now is just an illusion?",
-      "visual_keywords": [
-        "underground cave darkness",
-        "scientist alone cave",
-        "circadian rhythm sleep",
-        "glacier cave exploration"
-      ]
-    },
-    {
-      "topic": "The Language With No Word for Numbers — Pirahã Tribe",
-      "teaser": "There is a tribe in the Amazon that has no words for any number — not one, not two, not ten — and their brains process the world completely differently because of it.",
-      "video_title": "The Tribe That Has No Word for Any Number",
-      "video_description": "The Pirahã people of the Amazon have no words for specific numbers — only rough concepts of 'few' and 'many.' When linguist Daniel Everett lived with them for years, he found they couldn't reliably distinguish between groups of two and three objects. Their language, unique in the world, challenged the foundational theory that all human languages share the same underlying structure.",
-      "tags": [
-        "piraha",
-        "amazontribe",
-        "linguistics",
-        "language",
-        "humanbrain",
-        "cognition",
-        "shorts",
-        "viral",
-        "trending",
         "didyouknow"
       ],
-      "script": "Deep in the Amazon lives a tribe with no word for one, no word for two, and no word for any number at all. The Pirahã people use only rough ideas — 'a few' or 'many.' When linguist Daniel Everett showed them two objects next to three objects, they consistently couldn't tell the difference. Their language has no counting, no colors, no time words beyond 'now.' And when researchers tested their memory, they found something extraordinary: without number words, the brain literally cannot hold precise quantities. Language doesn't just describe your world. It decides what your world contains.",
+      "script": "This plant spends up to ten years doing absolutely nothing — then opens for exactly 48 hours and smells like a rotting corpse. The corpse flower, standing nearly three meters tall, generates its own heat to blast the stench of decomposing flesh across a wide area, tricking insects into pollinating it. When one blooms, thousands of people queue for hours just to smell it. What does that say about us?",
       "visual_keywords": [
-        "Amazon tribe village",
-        "indigenous people Brazil",
-        "language linguistics abstract",
-        "counting objects hands"
+        "corpse flower bloom",
+        "giant tropical plant",
+        "botanical garden crowd",
+        "exotic rare flower"
       ]
     },
     {
-      "topic": "The Star That Should Not Exist — Methuselah Star HD 140283",
-      "teaser": "Astronomers found a star that is older than the universe itself — and they still haven't been able to fully explain it away.",
-      "video_title": "The Star That's Older Than the Universe",
-      "video_description": "HD 140283, nicknamed the Methuselah Star, was calculated to be approximately 14.5 billion years old — roughly 500 million years older than the universe's accepted age of 13.8 billion years. Astronomers have refined the margin of error to make the numbers technically compatible, but the star remains one of the most uncomfortable anomalies in modern cosmology.",
+      "topic": "The Money That Sank — Yap Island Stone Currency",
+      "teaser": "On a tiny Pacific island, the most valuable currency in the world sits at the bottom of the ocean — and everyone agrees it's still worth a fortune.",
+      "video_title": "Their Money Sank — They Still Accept It",
+      "video_description": "The people of Yap Island in Micronesia used enormous limestone discs, some weighing four tons, as currency. When one sank during transport, the community agreed it still counted as valid money. The concept predates modern banking's idea that currency value is purely a social agreement.",
       "tags": [
-        "methuselahstar",
-        "HD140283",
-        "universe",
-        "astronomy",
-        "cosmology",
-        "space",
+        "yapisland",
+        "stonemoney",
+        "micronesia",
+        "ancienteconomy",
+        "currency",
+        "history",
+        "anthropology",
         "shorts",
         "viral",
-        "facts",
+        "facts"
+      ],
+      "script": "On Yap Island, the most valuable coin in history sank to the bottom of the ocean — and everyone agreed to keep using it anyway. For centuries, Yapese people carved massive limestone discs, some weighing four tons, as currency. One sank during a storm at sea. The community simply decided it still existed, still had value, and still counted as payment. Modern banking invented nothing new.",
+      "visual_keywords": [
+        "stone disc currency",
+        "pacific island ocean",
+        "ancient money artifact",
+        "micronesia traditional culture"
+      ]
+    },
+    {
+      "topic": "The Immortal Cell Line — Henrietta Lacks' Living Cells",
+      "teaser": "A woman died in 1951 — but her cells are alive right now in laboratories across the entire world, and she never gave anyone permission.",
+      "video_title": "She Died in 1951. Her Cells Are Still Alive.",
+      "video_description": "Henrietta Lacks was a 31-year-old woman who died of cervical cancer in 1951. Unknown to her or her family, doctors harvested her cancer cells — called HeLa cells — which turned out to be immortal. Those cells have since been used in developing the polio vaccine, cancer research, and COVID-19 treatments, all without her family's consent.",
+      "tags": [
+        "henriettalacks",
+        "helacells",
+        "immortalcells",
+        "medicinehistory",
+        "biology",
+        "cellbiology",
+        "scienceethics",
+        "shorts",
+        "viral",
+        "facts"
+      ],
+      "script": "A 31-year-old woman died in 1951 — and her cells are dividing in a laboratory right now as you watch this. Henrietta Lacks had cancer cells so aggressive they simply refused to die. Scientists called them HeLa cells. They helped create the polio vaccine, advance cancer research, and develop COVID treatments. Her family wasn't told for 25 years. Did medicine save billions of lives by stealing one woman's body?",
+      "visual_keywords": [
+        "laboratory cell microscope",
+        "cancer cell biology",
+        "medical research lab",
+        "microscopy human cells"
+      ]
+    },
+    {
+      "topic": "The Town Frozen in 1986 — Pripyat Chernobyl Time Capsule",
+      "teaser": "There's a city of 50,000 people where every clock, every calendar, and every child's toy stopped on exactly the same day — and no one has lived there since.",
+      "video_title": "50,000 People Vanished in One Night",
+      "video_description": "Pripyat, Ukraine, was evacuated in under three hours on April 27, 1986, the day after the Chernobyl disaster. Residents were told to pack for three days. They never returned. The city remains frozen in time — with school books still open, ferris wheels never ridden, and radiation levels that remain lethal in certain zones today.",
+      "tags": [
+        "pripyat",
+        "chernobyl",
+        "abandonedcity",
+        "coldwarhistory",
+        "ukraine",
+        "nucleardisaster",
+        "ghosttown",
+        "shorts",
+        "viral",
         "trending"
       ],
-      "script": "In 2013, NASA measured a star just 190 light-years away and got a result that broke physics. HD 140283 — the Methuselah Star — came back at 14.5 billion years old. The universe is only 13.8 billion years old. This star is older than everything that exists. Scientists adjusted the margin of error to make the numbers technically overlap, but the anomaly never disappeared. It sits there, quietly, in our own cosmic backyard. Either our measurement of the universe's age is wrong, our measurement of the star is wrong — or something happened before the Big Bang. Astronomers have never fully agreed on which.",
+      "script": "Fifty thousand people were told to pack for three days — and never came back. On April 27, 1986, Pripyat was evacuated in under three hours after the Chernobyl reactor exploded overnight. School books sit open on desks. An amusement park, built for a May Day celebration that never happened, still stands. Some areas remain too radioactive to enter. The city has been waiting for its residents for nearly 40 years.",
       "visual_keywords": [
-        "ancient star space",
-        "Milky Way galaxy deep space",
-        "telescope observatory stars",
-        "universe age cosmology"
+        "Pripyat abandoned city",
+        "Chernobyl ghost town",
+        "abandoned amusement park ferris wheel",
+        "empty soviet buildings decay"
       ]
     }
-  ],
-  "candidate": {
-    "topic": "The Blind Man Who Sees With Sound — Daniel Kish",
-    "teaser": "He lost both eyes as a baby — yet today he rides a bike alone through traffic, and science still can't fully explain how.",
-    "video_title": "The Blind Man Who Navigates Like a Bat",
-    "video_description": "The Blind Man Who Sees With Sound — Daniel Kish\n\n#danielkish #echolocation #blindness #humanbrain #neuroscience",
-    "tags": [
-      "danielkish",
-      "echolocation",
-      "blindness",
-      "humanbrain",
-      "neuroscience",
-      "superability",
-      "shorts",
-      "viral",
-      "facts",
-      "didyouknow"
-    ],
-    "script": "He has no eyes — both were removed before he turned one. Yet Daniel Kish rides a bicycle through traffic, hikes mountain trails, and navigates cities completely alone. He taught himself to click his tongue and listen to the echo bouncing off walls, cars, and trees. Brain scans revealed something impossible: his visual cortex lights up exactly like a sighted person's. He literally built a second form of vision from silence. He now teaches this to blind children worldwide. So what else is the brain quietly capable of that we haven't discovered yet?",
-    "visual_keywords": [
-      "blind person walking city",
-      "brain scan neuroscience",
-      "echolocation sound waves",
-      "bicycle street navigation"
-    ]
-  },
-  "hashtag_options": [
-    "danielkish",
-    "echolocation",
-    "blindness",
-    "humanbrain",
-    "neuroscience",
-    "superability",
-    "shorts",
-    "viral",
-    "facts",
-    "didyouknow"
-  ],
-  "hashtag_message_id": 457,
-  "selected_hashtags": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "hashtag_started_at": "2026-12-17T18:47:27.988935+00:00",
-  "video_file_id": "BAACAgQAAxkDAAIBy2sle2sCMfY6w0dA7cdQ1I7GYBDFAAJyIQAClksoUS5119EPDGaOPQQ",
-  "review_started_at": "2026-12-18T18:29:00.017976+00:00",
-  "attempts": 1
+  ]
 }
