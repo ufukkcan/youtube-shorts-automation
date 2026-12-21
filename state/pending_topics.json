@@ -1,9 +1,9 @@
 {
   "batch_id": "20261219-2018",
   "trigger_date": "2026-12-19",
-  "message_id": 462,
+  "message_id": 465,
   "created_at": "2026-12-19T20:18:53.921326+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Vantablack Monopoly — One Man Owns the Darkest Color",
@@ -135,7 +135,7 @@
     "topic": "The Vantablack Monopoly — One Man Owns the Darkest Color",
     "teaser": "A single artist made it illegal for anyone else on Earth to use the world's darkest color — and the art world went to war over it.",
     "video_title": "One Man Made a Color Illegal to Use",
-    "video_description": "Vantablack absorbs 99.965% of all light — and artist Anish Kapoor holds the exclusive rights to use it in art. This sparked one of the most bizarre feuds in modern art history. Another artist created the world's pinkest pink in retaliation, and banned Kapoor from ever using it.",
+    "video_description": "The Vantablack Monopoly — One Man Owns the Darkest Color\n\n#vantablack #anishkapoor #art #color #modernart",
     "tags": [
       "vantablack",
       "anishkapoor",
@@ -169,6 +169,15 @@
     "facts"
   ],
   "hashtag_message_id": 463,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-20T17:47:18.359467+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-20T17:47:18.359467+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIB0WsphVqQI9GQxzNmatqTsSs4XKa8AAJ7IAACtSJJUaemjPzJadVIPQQ",
+  "review_started_at": "2026-12-21T20:00:27.052097+00:00",
+  "attempts": 1
 }
