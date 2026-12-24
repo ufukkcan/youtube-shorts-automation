@@ -3,7 +3,7 @@
   "trigger_date": "2026-12-23",
   "message_id": 468,
   "created_at": "2026-12-23T15:08:45.202787+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica",
@@ -135,5 +135,46 @@
         "St Petersburg Russia"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica",
+    "teaser": "Between 1915 and 1926, over a million people suddenly stopped moving — not dead, not asleep, just frozen.",
+    "video_title": "The Disease That Turned People Into Statues",
+    "video_description": "Encephalitis lethargica swept the world after WWI, leaving victims frozen in a waking trance for decades. Doctors had no explanation, and some patients didn't 'wake up' until the 1960s — 40 years later.",
+    "tags": [
+      "encephalitislethargica",
+      "sleepingsickness",
+      "medicalhistory",
+      "neurology",
+      "historicaldisease",
+      "braindisease",
+      "mystery",
+      "shorts",
+      "viral",
+      "facts"
+    ],
+    "script": "Over a million people suddenly froze — still breathing, eyes open, but completely unreachable. It started in 1915 and spread worldwide. Doctors called it encephalitis lethargica. Victims sat motionless for years, some for over 40 years, locked inside their own bodies. Then in 1969, a single experimental drug called L-DOPA woke dozens of them up simultaneously. They remembered everything. But within months, most froze again — permanently. So what exactly turned them off?",
+    "visual_keywords": [
+      "hospital ward vintage",
+      "sleeping patient",
+      "frozen statue",
+      "brain scan",
+      "1920s medical"
+    ]
+  },
+  "hashtag_options": [
+    "encephalitislethargica",
+    "sleepingsickness",
+    "medicalhistory",
+    "neurology",
+    "historicaldisease",
+    "braindisease",
+    "mystery",
+    "shorts",
+    "viral",
+    "facts"
+  ],
+  "hashtag_message_id": 469,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-24T14:26:26.946070+00:00"
 }
