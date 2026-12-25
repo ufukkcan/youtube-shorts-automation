@@ -1,9 +1,9 @@
 {
   "batch_id": "20261223-1508",
   "trigger_date": "2026-12-23",
-  "message_id": 468,
+  "message_id": 471,
   "created_at": "2026-12-23T15:08:45.202787+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica",
@@ -140,7 +140,7 @@
     "topic": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica",
     "teaser": "Between 1915 and 1926, over a million people suddenly stopped moving — not dead, not asleep, just frozen.",
     "video_title": "The Disease That Turned People Into Statues",
-    "video_description": "Encephalitis lethargica swept the world after WWI, leaving victims frozen in a waking trance for decades. Doctors had no explanation, and some patients didn't 'wake up' until the 1960s — 40 years later.",
+    "video_description": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica\n\n#encephalitislethargica #sleepingsickness #medicalhistory #neurology #historicaldisease",
     "tags": [
       "encephalitislethargica",
       "sleepingsickness",
@@ -175,6 +175,15 @@
     "facts"
   ],
   "hashtag_message_id": 469,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-24T14:26:26.946070+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-24T14:26:26.946070+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIB12suZI23Sz63L_Q-bcu-UNpUzNY-AAJEJAACustxUcz9hIgCKsYqPQQ",
+  "review_started_at": "2026-12-25T12:41:49.525286+00:00",
+  "attempts": 1
 }
