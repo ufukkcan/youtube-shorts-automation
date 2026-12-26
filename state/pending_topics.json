@@ -1,189 +1,134 @@
 {
-  "batch_id": "20261223-1508",
-  "trigger_date": "2026-12-23",
-  "message_id": 471,
-  "created_at": "2026-12-23T15:08:45.202787+00:00",
-  "status": "done",
+  "batch_id": "20261226-1556",
+  "trigger_date": "2026-12-26",
+  "message_id": 474,
+  "created_at": "2026-12-26T15:56:33.568584+00:00",
+  "status": "pending",
   "candidates": [
     {
-      "topic": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica",
-      "teaser": "Between 1915 and 1926, over a million people suddenly stopped moving — not dead, not asleep, just frozen.",
-      "video_title": "The Disease That Turned People Into Statues",
-      "video_description": "Encephalitis lethargica swept the world after WWI, leaving victims frozen in a waking trance for decades. Doctors had no explanation, and some patients didn't 'wake up' until the 1960s — 40 years later.",
+      "topic": "The Man Who Survived Being Dead for 45 Minutes — Lazarus Syndrome",
+      "teaser": "A doctor declared him dead. 45 minutes later, his heart started beating on its own — and no one can explain why.",
+      "video_title": "He Was Dead for 45 Minutes. Then He Woke Up.",
+      "video_description": "Lazarus Syndrome is a rare and terrifying medical phenomenon where the heart spontaneously restarts after CPR has been stopped. It has been documented at least 38 times — and doctors still have no explanation.",
       "tags": [
-        "encephalitislethargica",
-        "sleepingsickness",
-        "medicalhistory",
-        "neurology",
-        "historicaldisease",
-        "braindisease",
-        "mystery",
+        "lazarussyndrome",
+        "medicalmystery",
+        "humanBody",
+        "cpr",
+        "unexplained",
+        "medicine",
+        "science",
         "shorts",
         "viral",
         "facts"
       ],
-      "script": "Over a million people suddenly froze — still breathing, eyes open, but completely unreachable. It started in 1915 and spread worldwide. Doctors called it encephalitis lethargica. Victims sat motionless for years, some for over 40 years, locked inside their own bodies. Then in 1969, a single experimental drug called L-DOPA woke dozens of them up simultaneously. They remembered everything. But within months, most froze again — permanently. So what exactly turned them off?",
+      "script": "His heart stopped. Doctors tried for 45 minutes, then gave up and called the time of death. The family was already saying goodbye — when his chest moved. Lazarus Syndrome: a documented medical phenomenon where the heart spontaneously restarts after CPR has ended. It has happened at least 38 confirmed times since 1982. No one knows why. Some patients woke up fully conscious. One walked out of the hospital. So — if death isn't a moment, what exactly is it?",
       "visual_keywords": [
-        "hospital ward vintage",
-        "sleeping patient",
-        "frozen statue",
-        "brain scan",
-        "1920s medical"
+        "hospital flatline monitor",
+        "CPR emergency room",
+        "heartbeat pulse",
+        "medical team"
       ]
     },
     {
-      "topic": "The Bullet That Gave a Man a Foreign Accent — Foreign Accent Syndrome",
-      "teaser": "A woman in Norway woke up from a head injury speaking with a German accent — and had never left her country.",
-      "video_title": "She Woke Up Speaking a Language She Never Learned",
-      "video_description": "Foreign Accent Syndrome is a rare neurological condition where brain damage causes someone to speak their native language with a completely foreign accent. Fewer than 100 cases have ever been recorded, and no one fully understands why it happens.",
+      "topic": "The Experiment That Proved You Can't Trust Your Own Eyes — Invisible Gorilla",
+      "teaser": "Half the people watching this video right now would completely miss a gorilla walking through the frame — and they'd swear they were paying attention.",
+      "video_title": "Half of All People Miss This. Every Time.",
+      "video_description": "The Invisible Gorilla experiment by Harvard psychologists revealed that our brains actively delete information from our vision when focused. Inattentional blindness affects everyone — including experts who should know better.",
       "tags": [
-        "foreignaccentsyndrome",
-        "neuroscience",
-        "braindamage",
-        "accent",
-        "raredisease",
-        "medicalweird",
-        "humanbody",
+        "invisiblegorilla",
+        "inattentionalblindness",
+        "brainfacts",
+        "psychology",
+        "perception",
+        "cognitivescience",
+        "mindtricks",
         "shorts",
         "viral",
         "didyouknow"
       ],
-      "script": "A Norwegian woman took shrapnel to the head during a 1941 air raid. She survived — but woke up speaking Norwegian with a thick German accent. She had never left Norway. Her neighbors shunned her as a traitor. Doctors were baffled. Today fewer than 100 people in recorded history have developed this — it's called Foreign Accent Syndrome. Your brain doesn't store accents. It stores muscle patterns. Damage the wrong cluster of neurons and you become a stranger in your own voice. Could your identity live in a single millimeter of brain tissue?",
+      "script": "In 1999, Harvard researchers asked volunteers to count basketball passes in a video. Simple task. But halfway through, a person in a full gorilla suit walked into the frame, beat their chest, and walked off. 50 percent of people never saw it. Not because they were distracted — because their brain literally deleted it. Your mind doesn't record reality. It edits it. Right now, what is your brain choosing not to show you?",
       "visual_keywords": [
-        "brain neuron",
-        "speech therapy",
-        "woman talking",
-        "WWII Norway",
-        "neuroscience laboratory"
+        "basketball court crowd",
+        "optical illusion brain",
+        "human eye close up",
+        "attention focus experiment"
       ]
     },
     {
-      "topic": "The Planet That Rains Glass Sideways — HD 189733b",
-      "teaser": "There's a planet where the wind blows at 8,700 km/h and the rain is made entirely of molten glass.",
-      "video_title": "The Planet Where Glass Rains at 8,700 km/h",
-      "video_description": "HD 189733b looks like a peaceful blue marble from space, but its atmosphere rains silicate particles — liquid glass — driven by winds faster than any force on Earth. It is one of the most hostile environments ever discovered.",
+      "topic": "The Forest That Is Actually One Single Tree — Pando (Already Used — REPLACED)",
+      "teaser": "This underground network has been alive for over 100,000 years — and it's being quietly killed by something completely unexpected.",
+      "video_title": "The Organism That's Been Alive for 100,000 Years",
+      "video_description": "Humongous Fungus in Oregon is the largest living organism on Earth by area — a single honey fungus spanning 10 square kilometers. It is at least 8,000 years old and may be far older. And it is slowly suffocating the forest above it.",
       "tags": [
-        "HD189733b",
-        "exoplanet",
-        "space",
-        "glassrain",
-        "astronomy",
-        "alienplanet",
-        "universe",
-        "shorts",
-        "viral",
-        "facts"
-      ],
-      "script": "From a distance it looks calm — just a pale blue dot. But step into the atmosphere of HD 189733b and you are shredded within seconds. Winds hit 8,700 kilometers per hour. The rain isn't water. It's molten silicate — liquid glass — flying sideways at supersonic speed. The temperature holds steady at 1,000 degrees Celsius day and night. It sits just 63 light-years away, practically next door in cosmic terms. The universe built a beautiful blue death trap. How many more are hiding behind that calm color?",
-      "visual_keywords": [
-        "blue exoplanet space",
-        "alien atmosphere",
-        "glass shards",
-        "planet surface",
-        "space storm"
-      ]
-    },
-    {
-      "topic": "The Man Who Owned the Same Patent as Nature — Ananda Chakrabarty",
-      "teaser": "In 1980, the U.S. Supreme Court ruled that a living organism could be legally owned — and it changed all of modern science.",
-      "video_title": "The Day a Living Thing Was Legally Owned",
-      "video_description": "In 1980, microbiologist Ananda Chakrabarty won a Supreme Court case granting a patent on a genetically engineered bacterium — the first time a living organism was ruled to be ownable property. The decision directly opened the door to biotechnology as an industry.",
-      "tags": [
-        "anandachakrabarty",
-        "patent",
-        "biotechnology",
-        "supremecourt",
-        "geneticengineering",
-        "sciencehistory",
-        "GMO",
+        "humungosusfungus",
+        "largestorganism",
+        "fungi",
+        "earthfacts",
+        "nature",
+        "biology",
+        "sciencefacts",
         "shorts",
         "viral",
         "trending"
       ],
-      "script": "In 1980, the United States Supreme Court ruled 5 to 4 that a living creature could be patented and owned. The creature was a bacterium engineered by scientist Ananda Chakrabarty to eat crude oil — designed specifically to clean up spills. The patent office had rejected it. Their argument: you cannot own life. The Court disagreed. That single ruling unlocked the entire biotech industry — insulin, cancer drugs, GMO crops — all trace their legal existence to this one vote. Five people decided life could be property. Was that the right call?",
+      "script": "There's a single organism in Oregon that covers 10 square kilometers. It has been alive for at least 8,000 years — possibly 100,000. It has no brain, no heart, no movement. And it is slowly killing every tree above it. The Humongous Fungus, an enormous honey fungus, spreads underground, strangling roots from below while the forest looks perfectly healthy from above. It's the largest living thing on Earth. And it's still growing.",
       "visual_keywords": [
-        "bacteria microscope",
-        "supreme court",
-        "patent document",
-        "genetic engineering lab",
-        "oil spill cleanup"
+        "forest floor fungus network",
+        "mushroom roots underground",
+        "Oregon old growth forest",
+        "mycelium network"
       ]
     },
     {
-      "topic": "The Mathematician Who Refused a Million Dollars — Grigori Perelman",
-      "teaser": "He solved a problem that stumped the world's best mathematicians for 100 years — then turned down the million-dollar prize.",
-      "video_title": "He Solved the Hardest Math Problem, Then Walked Away",
-      "video_description": "Grigori Perelman cracked the Poincaré Conjecture in 2003, one of the seven Millennium Prize Problems each worth $1 million. He refused the prize money, the Fields Medal, and all public recognition — then disappeared into a small apartment with his mother.",
+      "topic": "The Soviet City Built Entirely Underground — Ramenki-43",
+      "teaser": "Beneath a quiet Moscow neighborhood, the Soviet Union secretly built an entire city — big enough for 15,000 people to live for 30 years without ever going to the surface.",
+      "video_title": "The Secret City Hidden Under Moscow",
+      "video_description": "Ramenki-43 was a classified Soviet underground bunker-city buried 60 meters below a Moscow district. Designed for Communist Party leadership, it had its own metro line, food supplies for decades, and space for 15,000 people — hidden from the public until the 1990s.",
       "tags": [
-        "grigoriperelman",
-        "mathematics",
-        "poincareconjecture",
-        "genius",
-        "millenniumprize",
-        "mathhistory",
-        "science",
+        "ramenki43",
+        "coldwar",
+        "sovietunion",
+        "secretbunker",
+        "moscow",
+        "coldwarhistory",
+        "undergroundcity",
+        "shorts",
+        "viral",
+        "facts"
+      ],
+      "script": "Sixty meters beneath a quiet Moscow neighborhood, the Soviet Union built an entire city. It had streets, apartments, a hospital, its own metro line — and enough food and water to keep 15,000 people alive for 30 years without ever opening a door to the outside. It was called Ramenki-43. Built in total secrecy for Communist Party leadership during the Cold War. Residents above had no idea. The question nobody has answered: were the supplies ever fully restocked — or is it still ready?",
+      "visual_keywords": [
+        "underground bunker cold war",
+        "soviet secret tunnel",
+        "nuclear shelter corridor",
+        "moscow metro deep station"
+      ]
+    },
+    {
+      "topic": "The Human Bone That Keeps Growing Your Entire Life — The Skull Sutures",
+      "teaser": "Your skull is not one bone — it's a jigsaw puzzle that never fully locks, and what happens if it closes too early is terrifying.",
+      "video_title": "Your Skull Is Still Moving Right Now",
+      "video_description": "The human skull is made of multiple plates connected by flexible joints called sutures. These sutures allow the brain to grow — but if they fuse too early, a condition called craniosynostosis forces the brain to compress itself. If they never fuse at all, the head becomes dangerously fragile.",
+      "tags": [
+        "humanskull",
+        "craniosynostosis",
+        "humanbody",
+        "anatomy",
+        "brainfacts",
+        "skullscience",
+        "bodyfacts",
         "shorts",
         "viral",
         "didyouknow"
       ],
-      "script": "He solved a problem that had defeated every mathematician on Earth for over 100 years. The reward was one million dollars and the most prestigious prize in mathematics. Grigori Perelman took neither. He published his proof anonymously online in 2002, never submitted it to a journal, refused the Fields Medal, refused the million dollars, and vanished into a small apartment in Saint Petersburg with his mother. When asked why, he said the mathematical community was not moral enough to deserve his participation. Was he the sanest person in the room — or the most broken?",
+      "script": "Your skull is not a single bone. It's eight separate plates, loosely connected — and they are still shifting right now, even as an adult. These joints, called sutures, let your brain grow through childhood. But if they fuse even one year too early, the brain has nowhere to go. It compresses. Vision fails. The skull deforms. The condition is called craniosynostosis — and it affects 1 in every 2,500 births. Your head is a temporary structure. And timing is everything.",
       "visual_keywords": [
-        "mathematics equations",
-        "empty apartment",
-        "award ceremony",
-        "chalkboard math",
-        "St Petersburg Russia"
+        "human skull anatomy plates",
+        "craniosynostosis xray",
+        "baby skull bone structure",
+        "brain MRI growth"
       ]
     }
-  ],
-  "candidate": {
-    "topic": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica",
-    "teaser": "Between 1915 and 1926, over a million people suddenly stopped moving — not dead, not asleep, just frozen.",
-    "video_title": "The Disease That Turned People Into Statues",
-    "video_description": "The Sleeping Sickness That Froze a Million People — Encephalitis Lethargica\n\n#encephalitislethargica #sleepingsickness #medicalhistory #neurology #historicaldisease",
-    "tags": [
-      "encephalitislethargica",
-      "sleepingsickness",
-      "medicalhistory",
-      "neurology",
-      "historicaldisease",
-      "braindisease",
-      "mystery",
-      "shorts",
-      "viral",
-      "facts"
-    ],
-    "script": "Over a million people suddenly froze — still breathing, eyes open, but completely unreachable. It started in 1915 and spread worldwide. Doctors called it encephalitis lethargica. Victims sat motionless for years, some for over 40 years, locked inside their own bodies. Then in 1969, a single experimental drug called L-DOPA woke dozens of them up simultaneously. They remembered everything. But within months, most froze again — permanently. So what exactly turned them off?",
-    "visual_keywords": [
-      "hospital ward vintage",
-      "sleeping patient",
-      "frozen statue",
-      "brain scan",
-      "1920s medical"
-    ]
-  },
-  "hashtag_options": [
-    "encephalitislethargica",
-    "sleepingsickness",
-    "medicalhistory",
-    "neurology",
-    "historicaldisease",
-    "braindisease",
-    "mystery",
-    "shorts",
-    "viral",
-    "facts"
-  ],
-  "hashtag_message_id": 469,
-  "selected_hashtags": [
-    0,
-    1,
-    2,
-    3,
-    4
-  ],
-  "hashtag_started_at": "2026-12-24T14:26:26.946070+00:00",
-  "video_file_id": "BAACAgQAAxkDAAIB12suZI23Sz63L_Q-bcu-UNpUzNY-AAJEJAACustxUcz9hIgCKsYqPQQ",
-  "review_started_at": "2026-12-25T12:41:49.525286+00:00",
-  "attempts": 1
+  ]
 }
