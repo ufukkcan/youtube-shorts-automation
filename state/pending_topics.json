@@ -3,7 +3,7 @@
   "trigger_date": "2026-12-26",
   "message_id": 474,
   "created_at": "2026-12-26T15:56:33.568584+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "The Man Who Survived Being Dead for 45 Minutes — Lazarus Syndrome",
@@ -130,5 +130,45 @@
         "brain MRI growth"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "The Man Who Survived Being Dead for 45 Minutes — Lazarus Syndrome",
+    "teaser": "A doctor declared him dead. 45 minutes later, his heart started beating on its own — and no one can explain why.",
+    "video_title": "He Was Dead for 45 Minutes. Then He Woke Up.",
+    "video_description": "Lazarus Syndrome is a rare and terrifying medical phenomenon where the heart spontaneously restarts after CPR has been stopped. It has been documented at least 38 times — and doctors still have no explanation.",
+    "tags": [
+      "lazarussyndrome",
+      "medicalmystery",
+      "humanBody",
+      "cpr",
+      "unexplained",
+      "medicine",
+      "science",
+      "shorts",
+      "viral",
+      "facts"
+    ],
+    "script": "His heart stopped. Doctors tried for 45 minutes, then gave up and called the time of death. The family was already saying goodbye — when his chest moved. Lazarus Syndrome: a documented medical phenomenon where the heart spontaneously restarts after CPR has ended. It has happened at least 38 confirmed times since 1982. No one knows why. Some patients woke up fully conscious. One walked out of the hospital. So — if death isn't a moment, what exactly is it?",
+    "visual_keywords": [
+      "hospital flatline monitor",
+      "CPR emergency room",
+      "heartbeat pulse",
+      "medical team"
+    ]
+  },
+  "hashtag_options": [
+    "lazarussyndrome",
+    "medicalmystery",
+    "humanBody",
+    "cpr",
+    "unexplained",
+    "medicine",
+    "science",
+    "shorts",
+    "viral",
+    "facts"
+  ],
+  "hashtag_message_id": 475,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-27T16:08:31.656178+00:00"
 }
