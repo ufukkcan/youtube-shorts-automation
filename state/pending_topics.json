@@ -1,9 +1,9 @@
 {
   "batch_id": "20261226-1556",
   "trigger_date": "2026-12-26",
-  "message_id": 474,
+  "message_id": 477,
   "created_at": "2026-12-26T15:56:33.568584+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Man Who Survived Being Dead for 45 Minutes — Lazarus Syndrome",
@@ -135,7 +135,7 @@
     "topic": "The Man Who Survived Being Dead for 45 Minutes — Lazarus Syndrome",
     "teaser": "A doctor declared him dead. 45 minutes later, his heart started beating on its own — and no one can explain why.",
     "video_title": "He Was Dead for 45 Minutes. Then He Woke Up.",
-    "video_description": "Lazarus Syndrome is a rare and terrifying medical phenomenon where the heart spontaneously restarts after CPR has been stopped. It has been documented at least 38 times — and doctors still have no explanation.",
+    "video_description": "The Man Who Survived Being Dead for 45 Minutes — Lazarus Syndrome\n\n#lazarussyndrome #medicalmystery #humanBody #cpr #unexplained",
     "tags": [
       "lazarussyndrome",
       "medicalmystery",
@@ -169,6 +169,15 @@
     "facts"
   ],
   "hashtag_message_id": 475,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-27T16:08:31.656178+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-27T16:08:31.656178+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIB3WsylVyfX1JpOM5xqPfC0SxSufDSAAIBHwACGkSZUQJNuYmz8_lxPQQ",
+  "review_started_at": "2026-12-28T16:59:09.080655+00:00",
+  "attempts": 1
 }
