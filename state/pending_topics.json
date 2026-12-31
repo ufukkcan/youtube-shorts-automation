@@ -3,7 +3,7 @@
   "trigger_date": "2026-12-30",
   "message_id": 480,
   "created_at": "2026-12-30T19:48:27.371238+00:00",
-  "status": "pending",
+  "status": "selecting_hashtags",
   "candidates": [
     {
       "topic": "The Man Who Couldn't Make New Memories — Henry Molaison (HM)",
@@ -135,5 +135,46 @@
         "bulletin atomic scientists"
       ]
     }
-  ]
+  ],
+  "candidate": {
+    "topic": "The Man Who Couldn't Make New Memories — Henry Molaison (HM)",
+    "teaser": "He woke up every single morning believing it was 1953 — and science owes everything to him.",
+    "video_title": "He Lived the Same Day for 55 Years",
+    "video_description": "Henry Molaison had brain surgery at 27 and permanently lost the ability to form new memories. For 55 years, every morning was 1953. His condition became the most studied case in neuroscience history.",
+    "tags": [
+      "henrymolaison",
+      "memory",
+      "neuroscience",
+      "brainsurgery",
+      "amnesia",
+      "psychology",
+      "humanbrain",
+      "shorts",
+      "viral",
+      "facts"
+    ],
+    "script": "In 1953, surgeons removed a small piece of Henry Molaison's brain to cure his seizures. It worked. But when he woke up, something was gone forever — the ability to form any new memory. Every single morning for 55 years, he believed it was still 1953. He'd meet his doctors daily and greet them as strangers every time. He read the same magazine repeatedly, laughing at the same jokes. He never knew he was history's most studied brain. Do you still think memory is who you are?",
+    "visual_keywords": [
+      "brain scan",
+      "hospital memory",
+      "neuroscience lab",
+      "vintage 1953 calendar",
+      "MRI brain"
+    ]
+  },
+  "hashtag_options": [
+    "henrymolaison",
+    "memory",
+    "neuroscience",
+    "brainsurgery",
+    "amnesia",
+    "psychology",
+    "humanbrain",
+    "shorts",
+    "viral",
+    "facts"
+  ],
+  "hashtag_message_id": 481,
+  "selected_hashtags": [],
+  "hashtag_started_at": "2026-12-31T18:09:02.719787+00:00"
 }
