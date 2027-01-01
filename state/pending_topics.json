@@ -1,9 +1,9 @@
 {
   "batch_id": "20261230-1948",
   "trigger_date": "2026-12-30",
-  "message_id": 480,
+  "message_id": 483,
   "created_at": "2026-12-30T19:48:27.371238+00:00",
-  "status": "selecting_hashtags",
+  "status": "reviewing",
   "candidates": [
     {
       "topic": "The Man Who Couldn't Make New Memories — Henry Molaison (HM)",
@@ -140,7 +140,7 @@
     "topic": "The Man Who Couldn't Make New Memories — Henry Molaison (HM)",
     "teaser": "He woke up every single morning believing it was 1953 — and science owes everything to him.",
     "video_title": "He Lived the Same Day for 55 Years",
-    "video_description": "Henry Molaison had brain surgery at 27 and permanently lost the ability to form new memories. For 55 years, every morning was 1953. His condition became the most studied case in neuroscience history.",
+    "video_description": "The Man Who Couldn't Make New Memories — Henry Molaison (HM)\n\n#henrymolaison #memory #neuroscience #brainsurgery #amnesia",
     "tags": [
       "henrymolaison",
       "memory",
@@ -175,6 +175,15 @@
     "facts"
   ],
   "hashtag_message_id": 481,
-  "selected_hashtags": [],
-  "hashtag_started_at": "2026-12-31T18:09:02.719787+00:00"
+  "selected_hashtags": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "hashtag_started_at": "2026-12-31T18:09:02.719787+00:00",
+  "video_file_id": "BAACAgQAAxkDAAIB42s3_TUbSI9WIUhxmLXoFdaUczDjAALjIAACTl_AUTBbmISzIJryPQQ",
+  "review_started_at": "2027-01-01T19:23:33.625798+00:00",
+  "attempts": 1
 }
